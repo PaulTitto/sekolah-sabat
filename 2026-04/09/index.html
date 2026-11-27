@@ -128,7 +128,7 @@
   <!-- BAGIKAN / KARTU INSTAGRAM -->
   <section id="bagikan" class="no-print mt-14">
     <h2 class="text-2xl font-bold mb-2">Kartu Pokok Utama</h2>
-    <p class="text-sm text-gray-600 mb-5 max-w-2xl">Enam kartu vertikal (1080×1920, rasio 9:16) bergaya Spotify Wrapped — satu kartu pembuka dan lima tes nabi. Ketuk gambar untuk membukanya penuh, lalu simpan atau tekan lama untuk mengunduh dan bagikan ke Instagram.</p>
+    <p class="text-sm text-gray-600 mb-5 max-w-2xl">Tujuh kartu vertikal (1080×1920, rasio 9:16) bergaya Spotify Wrapped — satu kartu pembuka, lima tes nabi, dan satu kartu pokok utama. Ketuk gambar untuk membukanya penuh, lalu simpan atau tekan lama untuk mengunduh dan bagikan ke Instagram.</p>
     <div class="grid grid-cols-2 lg:grid-cols-3 gap-4" id="share-grid"></div>
     <p class="mt-4 text-xs text-gray-500">Teks pada kartu: lima tes nabi dari pelajaran “Menguji Para Nabi”. <span id="share-week">Pelajaran 09 · 21–27 November 2026</span>.</p>
   </section>
@@ -329,6 +329,7 @@ const SHARE = [
   {n:'4', t:'Tes 3 · Berpusat pada Yesus'},
   {n:'5', t:'Tes 4 · Buah Kehidupan'},
   {n:'6', t:'Tes 5 · Nubuat Tergenapi'},
+  {n:'7', t:'Pokok Utama — Kecaplah dan lihatlah'},
 ];
 document.getElementById('share-grid').innerHTML = SHARE.map(c=>`
   <a href="/2026-04/09/share/pokok-utama-9x16-${c.n}.png" target="_blank" rel="noopener"
