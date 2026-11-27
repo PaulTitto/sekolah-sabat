@@ -61,6 +61,7 @@
     <nav class="ml-auto flex items-center gap-2 text-sm">
       <a href="#pelajaran" class="px-3 py-1.5 rounded-md hover:bg-gray-100">Pelajaran</a>
       <a href="#ringkasan" class="px-3 py-1.5 rounded-md hover:bg-gray-100">Ringkasan</a>
+      <a href="#bagikan" class="px-3 py-1.5 rounded-md hover:bg-gray-100">Bagikan</a>
       <a href="#catatan" class="px-3 py-1.5 rounded-md hover:bg-gray-100">Catatan</a>
       <a href="#bacaan" class="px-3 py-1.5 rounded-md hover:bg-gray-100">Bacaan</a>
       <button onclick="window.print()" class="px-3 py-1.5 rounded-md bg-[#5A2C32] text-white hover:bg-[#541B23]">Cetak</button>
@@ -122,6 +123,14 @@
       <p class="text-xs font-semibold tracking-widest text-gray-400 uppercase mb-2">Pokok Utama</p>
       <p class="serif text-lg leading-relaxed">Tidak ada satu ujian tunggal bagi kenabian: supranatural, harmoni dengan Alkitab, berpusat pada Yesus, buah kehidupan, dan nubuat yang tergenapi — semuanya harus lulus bersama, sebagaimana berlian lulus beberapa pengujian. Dan di atas semuanya: “Kecaplah dan lihatlah” — bukti terkuat selalu pengalaman pribadi yang penuh doa dengan tulisan itu sendiri.</p>
     </div>
+  </section>
+
+  <!-- BAGIKAN / KARTU INSTAGRAM -->
+  <section id="bagikan" class="no-print mt-14">
+    <h2 class="text-2xl font-bold mb-2">Kartu Pokok Utama</h2>
+    <p class="text-sm text-gray-600 mb-5 max-w-2xl">Enam kartu vertikal (1080×1920, rasio 9:16) bergaya Spotify Wrapped — satu kartu pembuka dan lima tes nabi. Ketuk gambar untuk membukanya penuh, lalu simpan atau tekan lama untuk mengunduh dan bagikan ke Instagram.</p>
+    <div class="grid grid-cols-2 lg:grid-cols-3 gap-4" id="share-grid"></div>
+    <p class="mt-4 text-xs text-gray-500">Teks pada kartu: lima tes nabi dari pelajaran “Menguji Para Nabi”. <span id="share-week">Pelajaran 09 · 21–27 November 2026</span>.</p>
   </section>
 
   <!-- CATATAN / REFERENSI -->
@@ -311,6 +320,28 @@ document.querySelectorAll('.day-card').forEach(b=>{
     el.scrollIntoView({behavior:'smooth',block:'start'});
   });
 });
+
+// Render share cards (Instagram 9:16, gaya Spotify)
+const SHARE = [
+  {n:'1', t:'Cover — Menguji Para Nabi'},
+  {n:'2', t:'Tes 1 · Supranatural — bukan tes mutlak'},
+  {n:'3', t:'Tes 2 · Harmoni dengan Alkitab'},
+  {n:'4', t:'Tes 3 · Berpusat pada Yesus'},
+  {n:'5', t:'Tes 4 · Buah Kehidupan'},
+  {n:'6', t:'Tes 5 · Nubuat Tergenapi'},
+];
+document.getElementById('share-grid').innerHTML = SHARE.map(c=>`
+  <a href="/2026-04/09/share/pokok-utama-9x16-${c.n}.png" target="_blank" rel="noopener"
+     class="group block rounded-2xl overflow-hidden border border-black/5 shadow-sm bg-white">
+    <div class="overflow-hidden">
+      <img src="/2026-04/09/share/pokok-utama-9x16-${c.n}.png" alt="Kartu pokok utama ${c.n}" loading="lazy"
+           class="w-full aspect-[9/16] object-cover group-hover:scale-[1.02] transition-transform duration-300">
+    </div>
+    <div class="p-3 flex items-center justify-between gap-2">
+      <span class="text-xs font-medium text-gray-700 leading-snug">${c.t}</span>
+      <span class="text-[11px] font-semibold text-gray-400 shrink-0">9:16</span>
+    </div>
+  </a>`).join('');
 
 // Build print view
 document.getElementById('print-area').innerHTML = `
