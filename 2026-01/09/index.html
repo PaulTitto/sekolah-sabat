@@ -10,43 +10,47 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
-  :root{{
+  :root{
     --c-primary:#5A2C32;
     --c-primary-dark:#541B23;
     --c-ink:#1F2328;
     --c-muted:#5B6470;
-  }}
-  html{{scroll-behavior:smooth}}
-  body{{font-family:'Inter',system-ui,sans-serif;color:var(--c-ink);background:#F7F5F1}}
-  .serif{{font-family:'Lora',Georgia,serif}}
-  .prose-lesson p{{margin:0 0 1rem;line-height:1.78;font-size:1.05rem;color:#333A42}}
-  .prose-lesson p:last-child{{margin-bottom:0}}
-  .prose-lesson .q{{font-weight:600;color:var(--c-primary-dark);background:#FBF3F1;border-left:3px solid var(--c-primary);padding:.7rem .9rem;border-radius:.4rem;margin:1.25rem 0}}
-  .day-body h3{{font-family:'Lora',Georgia,serif;font-size:1.2rem;font-weight:600;margin:1.5rem 0 .5rem;color:var(--c-primary-dark)}}
-  .day-body h4{{font-family:'Lora',Georgia,serif;font-size:1.05rem;font-weight:600;margin:1.25rem 0 .4rem}}
-  .day-body ul,.day-body ol{{margin:0 0 1rem 1.25rem;line-height:1.75}}
-  .day-body ul{{list-style:disc}}
-  .day-body ol{{list-style:decimal}}
-  .day-body li{{margin-bottom:.35rem}}
-  .day-body blockquote{{margin:1rem 0;padding:.85rem 1rem;background:#FBF3F1;border-left:3px solid var(--c-primary);border-radius:.4rem;font-style:italic;color:#3A2A2C}}
-  .day-body hr{{border:none;border-top:1px solid #E5E0D8;margin:1.5rem 0}}
-  .day-body a{{color:var(--c-primary);text-decoration:underline;text-underline-offset:2px}}
-  .day-body a:hover{{color:var(--c-primary-dark)}}
-  .day-body em{{color:#4A4038}}
-  .day-body .fn{{color:#8A919A;font-size:.9em}}
-  .reflect{{margin:1.25rem 0;padding:.9rem 1.05rem;background:#FBF3F1;border-left:3px solid var(--c-primary);border-radius:.4rem}}
-  .reflect .r-q{{display:block;font-family:'Lora',Georgia,serif;font-size:1.02rem;font-style:italic;color:var(--c-primary-dark);line-height:1.6}}
-  .reflect .r-q + .r-q{{margin-top:.5rem}}
-  .reflect .r-why{{display:block;margin-top:.55rem;font-family:'Inter',sans-serif;font-style:normal;font-weight:600;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#8A6A6F}}
-  .chip{{display:inline-flex;align-items:center;gap:.4rem;font-size:.75rem;font-weight:600;letter-spacing:.02em;padding:.3rem .65rem;border-radius:999px}}
-  @media screen{{ .print-block{{display:none}} }}
-  @media print{{
-    body{{background:#fff}}
-    .no-print{{display:none !important}}
-    main{{visibility:hidden;position:absolute;left:-9999px}}
-    #print-area{{visibility:visible;position:static}}
-    .print-page{{page-break-inside:avoid}}
-  }}
+  }
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--c-ink);background:#F7F5F1}
+  .serif{font-family:'Lora',Georgia,serif}
+  .prose-lesson p{margin:0 0 1rem;line-height:1.78;font-size:1.05rem;color:#333A42}
+  .prose-lesson p:last-child{margin-bottom:0}
+  .prose-lesson .q{font-weight:600;color:var(--c-primary-dark);background:#FBF3F1;border-left:3px solid var(--c-primary);padding:.7rem .9rem;border-radius:.4rem;margin:1.25rem 0}
+  .day-body h3{font-family:'Lora',Georgia,serif;font-size:1.2rem;font-weight:600;margin:1.5rem 0 .5rem;color:var(--c-primary-dark)}
+  .day-body h4{font-family:'Lora',Georgia,serif;font-size:1.05rem;font-weight:600;margin:1.25rem 0 .4rem}
+  .day-body ul,.day-body ol{margin:0 0 1rem 1.25rem;line-height:1.75}
+  .day-body ul{list-style:disc}
+  .day-body ol{list-style:decimal}
+  .day-body li{margin-bottom:.35rem}
+  .day-body blockquote{margin:1rem 0;padding:.85rem 1rem;background:#FBF3F1;border-left:3px solid var(--c-primary);border-radius:.4rem;font-style:italic;color:#3A2A2C}
+  .day-body hr{border:none;border-top:1px solid #E5E0D8;margin:1.5rem 0}
+  .day-body a{color:var(--c-primary);text-decoration:underline;text-underline-offset:2px}
+  .day-body a:hover{color:var(--c-primary-dark)}
+  .day-body em{color:#4A4038}
+  .day-body .fn{color:#8A919A;font-size:.9em}
+  .reflect{margin:1.25rem 0;padding:.9rem 1.05rem;background:#FBF3F1;border-left:3px solid var(--c-primary);border-radius:.4rem}
+  .reflect .r-q{display:block;font-family:'Lora',Georgia,serif;font-size:1.02rem;font-style:italic;color:var(--c-primary-dark);line-height:1.6}
+  .reflect .r-q + .r-q{margin-top:.5rem}
+  .reflect .r-why{display:block;margin-top:.55rem;font-family:'Inter',sans-serif;font-style:normal;font-weight:600;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:#8A6A6F}
+  .chip{display:inline-flex;align-items:center;gap:.4rem;font-size:.75rem;font-weight:600;letter-spacing:.02em;padding:.3rem .65rem;border-radius:999px}
+  main{overflow-wrap:break-word}
+  @media (max-width:640px){
+    .prose-lesson p{font-size:1rem;line-height:1.75}
+  }
+  @media screen{ .print-block{display:none} }
+  @media print{
+    body{background:#fff}
+    .no-print{display:none !important}
+    main{visibility:hidden;position:absolute;left:-9999px}
+    #print-area{visibility:visible;position:static}
+    .print-page{page-break-inside:avoid}
+  }
 </style>
 </head>
 <body>
@@ -58,7 +62,7 @@
       <span class="font-bold tracking-tight">Sekolah Sabat</span>
     </a>
     <span class="text-sm text-gray-500 hidden sm:inline">Ringkasan · Triwulan 2026-01 · Pelajaran 09</span>
-    <nav class="ml-auto flex items-center gap-2 text-sm">
+    <nav class="ml-auto flex flex-wrap items-center justify-end gap-1.5 sm:gap-2 text-[13px] sm:text-sm max-w-full">
       <a href="#pelajaran" class="px-3 py-1.5 rounded-md hover:bg-gray-100">Pelajaran</a>
       <a href="#ringkasan" class="px-3 py-1.5 rounded-md hover:bg-gray-100">Ringkasan</a>
       <a href="#bacaan" class="px-3 py-1.5 rounded-md hover:bg-gray-100">Bacaan</a>
