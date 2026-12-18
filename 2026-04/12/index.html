@@ -1,0 +1,788 @@
+﻿<!DOCTYPE html>
+<html lang="id" data-theme="light" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Panduan Guru: Triwulan IV 2026 · Pelajaran 12 · Wahyu Nubuat Akhir Zaman</title>
+<style>
+:root{
+  --bg:#faf8f4; --surface:#ffffff; --surface-2:#f2efe8; --ink:#1c1b18; --muted:#5c584f;
+  --rule:#e2ddd2; --accent:#23476a; --accent-soft:#e8eff6; --gold:#9a6b16; --gold-soft:#fbf4e4;
+  --scarlet:#9e2a2b; --scarlet-soft:#fdf0f0; --shadow:0 10px 30px rgba(28,27,24,.08);
+  --h1:#23476a; --h2:#2d5a4c; --h3:#6b4c1b; --h4:#4a3f6b; --h5:#7a3b2e; --h6:#1f5c63; --h7:#6b5219; --h8:#5a2e46;
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+:root[data-theme="dark"]{
+  --bg:#141413; --surface:#1d1c1a; --surface-2:#272522; --ink:#edeae2; --muted:#a8a296;
+  --rule:#33302b; --accent:#7db0e0; --accent-soft:#1d2a38; --gold:#e0b25c; --gold-soft:#2b2416;
+  --scarlet:#f28b82; --scarlet-soft:#311c1c; --shadow:0 12px 32px rgba(0,0,0,.45);
+  --h1:#7db0e0; --h2:#6ec2a7; --h3:#e0b25c; --h4:#b3a4eb; --h5:#eb9380; --h6:#6bc7d1; --h7:#e0b865; --h8:#d98db3;
+}
+:root[data-mono="1"]{
+  --accent:#1c1b18; --gold:#1c1b18; --h1:#1c1b18; --h2:#1c1b18; --h3:#1c1b18; --h4:#1c1b18;
+  --h5:#1c1b18; --h6:#1c1b18; --h7:#1c1b18; --h8:#1c1b18;
+}
+:root[data-theme="dark"][data-mono="1"]{
+  --accent:#edeae2; --gold:#edeae2; --h1:#edeae2; --h2:#edeae2; --h3:#edeae2; --h4:#edeae2;
+  --h5:#edeae2; --h6:#edeae2; --h7:#edeae2; --h8:#edeae2;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink); font-family:var(--font-sans);
+  line-height:1.65; font-size:17px; padding-bottom:env(safe-area-inset-bottom);
+}
+.topbar{
+  position:sticky; top:0; z-index:40; background:color-mix(in srgb, var(--surface) 88%, transparent);
+  backdrop-filter:blur(10px); border-bottom:1px solid var(--rule);
+  padding:10px max(16px, env(safe-area-inset-right)) 10px max(16px, env(safe-area-inset-left));
+  display:flex; align-items:center; justify-content:space-between; gap:12px;
+}
+.topbar .brand{font-weight:700; font-size:14px; letter-spacing:.02em; color:var(--muted)}
+.controls{display:flex; gap:8px; flex-wrap:wrap}
+.controls button{
+  min-height:38px; padding:6px 12px; border-radius:8px; border:1px solid var(--rule);
+  background:var(--surface-2); color:var(--ink); font-size:13px; font-weight:600; cursor:pointer;
+}
+.controls button:hover{border-color:var(--accent)}
+.wrap{
+  max-width:1120px; margin:0 auto; padding:28px max(18px, env(safe-area-inset-right)) 64px max(18px, env(safe-area-inset-left));
+  display:grid; grid-template-columns:250px minmax(0, 68ch); gap:40px; align-items:start; justify-content:center;
+}
+nav.toc{
+  position:sticky; top:74px; background:var(--surface); border:1px solid var(--rule);
+  border-radius:14px; padding:16px; box-shadow:var(--shadow);
+}
+nav.toc .th{font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:0 0 10px}
+nav.toc a{
+  display:block; padding:6px 10px; border-radius:8px; color:var(--muted); text-decoration:none;
+  font-size:14px; line-height:1.35; margin-bottom:2px;
+}
+nav.toc a:hover, nav.toc a.active{background:var(--accent-soft); color:var(--accent); font-weight:600}
+details.toc-mobile{display:none; background:var(--surface); border:1px solid var(--rule); border-radius:12px; padding:12px 16px; margin-bottom:20px}
+details.toc-mobile summary{font-weight:700; cursor:pointer; font-size:15px}
+details.toc-mobile a{display:block; padding:8px 0; border-bottom:1px solid var(--rule); color:var(--ink); text-decoration:none; font-size:15px}
+details.toc-mobile a:last-child{border-bottom:none}
+
+main{max-width:68ch; width:100%}
+header.hero{
+  background:var(--surface); border:1px solid var(--rule); border-radius:16px;
+  padding:24px; margin-bottom:28px; box-shadow:var(--shadow);
+}
+.eyebrow{font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); margin:0 0 6px}
+h1{font-family:var(--font-serif); font-size:clamp(26px, 4vw, 34px); line-height:1.2; margin:0 0 16px}
+ul.facts{list-style:none; padding:0; margin:0 0 18px; display:grid; grid-template-columns:repeat(3, 1fr); gap:10px}
+ul.facts li{background:var(--surface-2); border-radius:10px; padding:10px 12px}
+ul.facts .k{display:block; font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); font-weight:700}
+ul.facts .v{font-size:14px; font-weight:600}
+dl.meta{margin:0; border-top:1px solid var(--rule); padding-top:14px}
+dl.meta dt{font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin-top:12px}
+dl.meta dd{margin:4px 0 0; font-size:15px}
+
+section.sec{
+  background:var(--surface); border:1px solid var(--rule); border-radius:16px;
+  padding:24px; margin-bottom:24px; border-left:5px solid var(--sec-c, var(--accent));
+}
+section.sec[data-hue="1"]{--sec-c:var(--h1)}
+section.sec[data-hue="2"]{--sec-c:var(--h2)}
+section.sec[data-hue="3"]{--sec-c:var(--h3)}
+section.sec[data-hue="4"]{--sec-c:var(--h4)}
+section.sec[data-hue="5"]{--sec-c:var(--h5)}
+section.sec[data-hue="6"]{--sec-c:var(--h6)}
+section.sec[data-hue="7"]{--sec-c:var(--h7)}
+section.sec[data-hue="8"]{--sec-c:var(--h8)}
+section.sec.apx{--sec-c:var(--accent)}
+
+section.sec h2{
+  margin:0 0 16px; font-family:var(--font-serif); font-size:22px; display:flex; align-items:center; gap:10px;
+}
+section.sec h2 .num{
+  display:inline-flex; align-items:center; justify-content:center; width:30px; height:30px;
+  border-radius:8px; background:var(--sec-c, var(--accent)); color:#fff; font-family:var(--font-sans);
+  font-size:14px; font-weight:700; flex:0 0 auto;
+}
+:root[data-theme="dark"] section.sec h2 .num{color:#141413}
+
+.objectives{list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(3, 1fr); gap:12px}
+.objectives li{background:var(--surface-2); border-radius:12px; padding:14px}
+.objectives .k{display:block; font-size:12px; font-weight:700; text-transform:uppercase; color:var(--sec-c); margin-bottom:4px}
+
+.profile, .twomin, .howto, .tonight, .flag, .qbig, .hard{
+  position:relative; border-radius:12px; padding:16px 16px 14px; margin:16px 0; border:1px solid var(--rule);
+}
+.profile::before, .twomin::before, .howto::before, .tonight::before, .flag::before, .setup::before, blockquote::before{
+  content:attr(data-label); display:inline-block; font-size:11px; font-weight:700;
+  text-transform:uppercase; letter-spacing:.07em; margin-bottom:6px; padding:2px 8px; border-radius:6px;
+}
+.profile{background:var(--accent-soft); border-color:color-mix(in srgb, var(--accent) 30%, transparent)}
+.profile::before{background:var(--accent); color:#fff}
+.twomin{background:var(--gold-soft); border-color:color-mix(in srgb, var(--gold) 35%, transparent); font-weight:500}
+.twomin::before{background:var(--gold); color:#fff}
+.howto{background:var(--surface-2); border-style:dashed; color:var(--muted); font-size:15px}
+.howto::before{background:var(--muted); color:#fff}
+.tonight{background:var(--accent-soft)}
+.tonight::before{background:var(--accent); color:#fff}
+.flag{background:var(--scarlet-soft); border-color:color-mix(in srgb, var(--scarlet) 40%, transparent)}
+.flag::before{background:var(--scarlet); color:#fff}
+
+blockquote{margin:14px 0; padding:14px 16px; border-radius:12px; border-left:4px solid var(--rule); background:var(--surface-2)}
+blockquote.scripture{border-left-color:var(--accent); background:var(--accent-soft)}
+blockquote.scripture::before{background:var(--accent); color:#fff}
+blockquote.egw{border-left-color:var(--gold); background:var(--gold-soft)}
+blockquote.egw::before{background:var(--gold); color:#fff}
+blockquote.cited{border-left-color:var(--muted)}
+blockquote.cited::before{background:var(--muted); color:#fff}
+.note{font-size:14px; color:var(--muted); margin:-6px 0 14px}
+
+.bq{margin:14px 0}
+.bq .tabs{display:flex; gap:6px; margin-bottom:6px}
+.bq .tabs button{
+  min-height:38px; padding:4px 12px; border-radius:8px; border:1px solid var(--rule);
+  background:var(--surface-2); color:var(--muted); font-size:12px; font-weight:700; cursor:pointer;
+}
+.bq .tabs button.on{background:var(--ink); color:var(--bg); border-color:var(--ink)}
+.bq .lang[data-l="id"]{display:none}
+:root[data-lang="id"] .bq .lang[data-l="en"]{display:none}
+:root[data-lang="id"] .bq .lang[data-l="id"]{display:block}
+:root[data-lang="both"] .bq .lang[data-l="en"], :root[data-lang="both"] .bq .lang[data-l="id"]{display:block}
+.bq[data-override="en"] .lang[data-l="en"]{display:block !important}
+.bq[data-override="en"] .lang[data-l="id"]{display:none !important}
+.bq[data-override="id"] .lang[data-l="id"]{display:block !important}
+.bq[data-override="id"] .lang[data-l="en"]{display:none !important}
+
+.tablewrap{overflow-x:auto; margin:16px 0; border-radius:12px; border:1px solid var(--rule)}
+table{width:100%; border-collapse:collapse; font-size:15px}
+th, td{padding:10px 12px; text-align:left; border-bottom:1px solid var(--rule); vertical-align:top}
+th{background:var(--surface-2); font-size:13px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted)}
+tr:last-child td{border-bottom:none}
+tr.key{background:var(--gold-soft)}
+tr.cut{background:var(--surface-2); color:var(--muted)}
+
+.day{border-top:1px solid var(--rule); padding-top:20px; margin-top:22px}
+.day h3{margin:0 0 4px; font-family:var(--font-serif); font-size:20px}
+.day .when{font-size:14px; color:var(--muted); margin:0 0 10px}
+.day .refs{font-size:14px; font-weight:600; color:var(--accent); margin:0 0 12px}
+.day h4{margin:14px 0 6px; font-size:14px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted)}
+
+.qbig{background:var(--surface-2)}
+.qbig .setup{margin:0 0 10px; font-size:15px}
+.qbig .setup::before{display:block; width:max-content; background:var(--accent); color:#fff}
+.qbig .ask{font-family:var(--font-serif); font-size:19px; font-weight:700; margin:8px 0 14px; line-height:1.4}
+.qbig h4{margin:12px 0 4px; font-size:13px; text-transform:uppercase; color:var(--muted)}
+
+.hard{background:var(--surface-2)}
+.hard .push{font-weight:700; color:var(--scarlet); margin:0 0 8px}
+
+a.v{color:var(--accent); text-decoration:underline dotted; text-underline-offset:3px; cursor:pointer; font-weight:600}
+.passage p{margin:8px 0}
+.passage b{color:var(--accent); margin-right:4px}
+details.fold{margin:14px 0; border:1px solid var(--rule); border-radius:10px; padding:10px 14px; background:var(--surface-2)}
+details.fold summary{cursor:pointer; font-weight:600; font-size:15px}
+
+.modal-backdrop{
+  position:fixed; inset:0; background:rgba(0,0,0,.5); z-index:100; display:none;
+  align-items:center; justify-content:center; padding:16px;
+}
+.modal-backdrop.open{display:flex}
+.modal{
+  background:var(--surface); color:var(--ink); border:1px solid var(--rule); border-radius:16px;
+  max-width:560px; width:100%; max-height:80vh; overflow-y:auto; padding:20px; box-shadow:var(--shadow);
+}
+.modal-head{display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--rule); padding-bottom:10px; margin-bottom:12px}
+.modal-head h3{margin:0; font-family:var(--font-serif); font-size:19px}
+.modal-close{min-width:38px; min-height:38px; border-radius:8px; border:1px solid var(--rule); background:var(--surface-2); color:var(--ink); font-size:18px; cursor:pointer}
+.modal-body p{margin:8px 0}
+.modal-body b{color:var(--accent); margin-right:4px}
+.modal-note{font-size:13px; color:var(--muted); margin-top:12px; border-top:1px solid var(--rule); padding-top:8px}
+
+footer.site-foot{text-align:center; font-size:13px; color:var(--muted); padding:20px 16px 40px; border-top:1px solid var(--rule); max-width:68ch; margin:0 auto}
+
+@media (max-width:1119px){
+  .wrap{grid-template-columns:1fr; max-width:min(68ch, 92vw); padding-top:18px}
+  nav.toc{display:none}
+  details.toc-mobile{display:block}
+  .objectives, ul.facts{grid-template-columns:repeat(3, 1fr)}
+}
+@media (max-width:720px){
+  ul.facts{grid-template-columns:repeat(2, 1fr)}
+  .objectives{grid-template-columns:1fr}
+  .modal-backdrop{align-items:flex-end; padding:0}
+  .modal{border-radius:16px 16px 0 0; max-height:75vh; padding-bottom:calc(20px + env(safe-area-inset-bottom))}
+}
+@media (max-width:620px){
+  .plan-t thead, table.verses thead{display:none}
+  .plan-t tr, table.verses tr{display:block; padding:10px 12px; border-bottom:1px solid var(--rule)}
+  .plan-t td, table.verses td{display:block; padding:3px 0; border:none}
+  .plan-t td:first-child, table.verses td:first-child{font-weight:700; color:var(--accent)}
+}
+@media (hover:none){
+  a.v{text-decoration:underline solid}
+  nav.toc a{min-height:44px; display:flex; align-items:center}
+}
+@media print{
+  .topbar, nav.toc, details.toc-mobile, .bq .tabs, .modal-backdrop{display:none !important}
+  .wrap{display:block; max-width:100%; padding:0}
+  main{max-width:100%}
+  .bq .lang{display:block !important}
+  details.fold{open:true}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span class="brand">Sekolah Sabat · Triwulan IV 2026 · Pelajaran 12</span>
+  <div class="controls">
+    <button type="button" id="btn-lang" aria-label="Ganti bahasa kutipan">Kutipan: EN</button>
+    <button type="button" id="btn-theme" aria-label="Ganti tema warna">Mode Gelap</button>
+    <button type="button" id="btn-mono" aria-label="Ganti mode monokrom">Mono</button>
+  </div>
+</div>
+
+<div class="wrap">
+  <nav class="toc" aria-label="Daftar Isi">
+    <p class="th">Daftar Isi</p>
+    <a href="#s1">1. Argumen Pekan Ini</a>
+    <a href="#s2">2. Tujuan Pembelajaran</a>
+    <a href="#s3">3. Rencana Diskusi (35m)</a>
+    <a href="#s4">4. Peta Hari demi Hari</a>
+    <a href="#s5">5. Dua Pertanyaan Utama</a>
+    <a href="#s6">6. Latar Belakang</a>
+    <a href="#s7">7. Ellen G. White Pekan Ini</a>
+    <a href="#s8">8. Menangani Bagian Sulit</a>
+    <a href="#apxa">Lampiran A: Teks Alkitab</a>
+    <a href="#apxb">Lampiran B: Sumber &amp; Majalah</a>
+  </nav>
+
+  <main>
+    <details class="toc-mobile">
+      <summary>Daftar Isi Panduan Guru</summary>
+      <a href="#s1">1. Argumen Pekan Ini</a>
+      <a href="#s2">2. Tujuan Pembelajaran</a>
+      <a href="#s3">3. Rencana Diskusi (35m)</a>
+      <a href="#s4">4. Peta Hari demi Hari</a>
+      <a href="#s5">5. Dua Pertanyaan Utama</a>
+      <a href="#s6">6. Latar Belakang</a>
+      <a href="#s7">7. Ellen G. White Pekan Ini</a>
+      <a href="#s8">8. Menangani Bagian Sulit</a>
+      <a href="#apxa">Lampiran A: Teks Alkitab</a>
+      <a href="#apxb">Lampiran B: Sumber &amp; Majalah</a>
+    </details>
+
+    <header class="hero">
+      <p class="eyebrow">Triwulan IV 2026 · Karunia Nubuat · Pelajaran 12</p>
+      <h1>Wahyu Nubuat Akhir Zaman</h1>
+      <ul class="facts">
+        <li><span class="k">Sabat</span><span class="v">19 Des 2026</span></li>
+        <li><span class="k">Profil Kelas</span><span class="v">Dewasa &amp; Dewasa Muda</span></li>
+        <li><span class="k">Waktu</span><span class="v">35 Menit</span></li>
+      </ul>
+      <dl class="meta">
+        <dt>Pekan Pelajaran</dt>
+        <dd>12–18 Desember 2026 (dibahas di kelas Sabat, 19 Desember 2026)</dd>
+        <dt>Bacalah untuk Pelajaran Pekan Ini</dt>
+        <dd>
+          <a class="v" data-v="Yl2:28,Yl2:29,Yl2:30,Yl2:31,Yl2:32" data-ref="Yoel 2:28-32">Yl. 2:28–32</a>;
+          <a class="v" data-v="Kis2:1,Kis2:2,Kis2:3,Kis2:4,Kis2:5,Kis2:6,Kis2:7,Kis2:8,Kis2:9,Kis2:10,Kis2:11,Kis2:12,Kis2:13,Kis2:14,Kis2:15,Kis2:16,Kis2:17,Kis2:18,Kis2:19,Kis2:20,Kis2:21" data-ref="Kisah Para Rasul 2:1-21">Kis. 2:1–21</a>;
+          <a class="v" data-v="Ef4:11,Ef4:12,Ef4:13,Ef4:14" data-ref="Efesus 4:11-14">Ef. 4:11–14</a>;
+          <a class="v" data-v="Why12:17" data-ref="Wahyu 12:17">Why. 12:17</a>;
+          <a class="v" data-v="Why19:10" data-ref="Wahyu 19:10">Why. 19:10</a>;
+          <a class="v" data-v="Kis2:36,Kis2:37,Kis2:38,Kis2:39,Kis2:40,Kis2:41,Kis2:42" data-ref="Kisah Para Rasul 2:36-42">Kis. 2:36–42</a>.
+        </dd>
+        <dt>Ayat Hafalan (<a class="v" data-v="Yl2:28,Yl2:29" data-ref="Yoel 2:28-29">Yoel 2:28, 29</a>)</dt>
+        <dd>
+          <blockquote class="scripture" data-label="Ayat Hafalan · TB">
+            "Kemudian dari pada itu akan terjadi, bahwa Aku akan mencurahkan Roh-Ku ke atas semua manusia, maka anak-anakmu laki-laki dan perempuan akan bernubuat; orang-orangmu yang tua akan mendapat mimpi, teruna-terunamu akan mendapat penglihatan-penglihatan. Juga ke atas hamba-hambamu laki-laki dan perempuan akan Kucurahkan Roh-Ku pada hari-hari itu."
+          </blockquote>
+        </dd>
+        <dt>Ayat Kunci Kelas (<a class="v" data-v="Why19:10" data-ref="Wahyu 19:10">Wahyu 19:10</a>)</dt>
+        <dd>
+          <blockquote class="scripture" data-label="Ayat Kunci · TB">
+            "Maka tersungkurlah aku di depan kakinya untuk menyembah dia, tetapi ia berkata kepadaku: 'Janganlah berbuat demikian! Aku adalah hamba, sama dengan engkau dan saudara-saudaramu, yang memiliki kesaksian Yesus. Sembahlah Allah! Karena kesaksian Yesus adalah roh nubuat.'"
+          </blockquote>
+        </dd>
+      </dl>
+    </header>
+
+    <section class="sec" data-hue="1" id="s1">
+      <h2><span class="num">1</span> Apa yang Sebenarnya Diperjuangkan Pekan Ini</h2>
+      <p>Pekan lalu kita melihat bagaimana Allah berbicara melalui para nabi kepada umat-Nya pada saat-saat krusial dalam sejarah Alkitab; pekan ini pelajaran menjawab pertanyaan yang menentukan: apakah karunia itu memiliki tanggal kedaluwarsa setelah kanon Alkitab ditutup, atau justru dijanjikan untuk memuncak menjelang kedatangan Yesus?</p>
+      <p>Pelajaran ini mengajukan satu argumen utama: Allah tidak pernah menyertakan <em>sunset provision</em> (klausul penghentian otomatis) bagi karunia nubuat. Sebaliknya, <a class="v" data-v="Yl2:28,Yl2:29,Yl2:30,Yl2:31,Yl2:32" data-ref="Yoel 2:28-32">Yoel 2</a>, <a class="v" data-v="Ef4:11,Ef4:12,Ef4:13,Ef4:14" data-ref="Efesus 4:11-14">Efesus 4</a>, serta <a class="v" data-v="Why12:17" data-ref="Wahyu 12:17">Wahyu 12:17</a> dan <a class="v" data-v="Why19:10" data-ref="Wahyu 19:10">19:10</a> menegaskan bahwa Roh Kudus terus memperlengkapi gereja melalui karunia nubuat sampai tubuh Kristus mencapai kedewasaan penuh dan misi akhir zaman selesai.</p>
+      <p>Konteks kelas Dewasa dan Dewasa Muda membuat tema ini dekat sekaligus sensitif. Generasi dewasa akrab dengan nama Ellen G. White tetapi jarang membuka konteks pelayanannya sebagai penggerak misi; sementara dewasa muda kerap bertanya jujur apakah suara kenabian abad ke-19 masih relevan bagi pergumulan iman mereka hari ini.</p>
+      <p>Pelajaran ini <strong>tidak</strong> mengatakan bahwa tulisan seorang nabi modern menggantikan atau sejajar dengan Alkitab, dan <strong>tidak</strong> mengajarkan bahwa kepemilikan tulisan nubuat otomatis menjadikan kita umat sisa yang aman. Tanda sejati bekerjanya Roh Nubuat selalu mengarah pada dua hal yang tak terpisahkan: meninggikan Yesus Kristus dan menggerakkan umat untuk misi bagi sesama.</p>
+    </section>
+
+    <section class="sec" data-hue="2" id="s2">
+      <h2><span class="num">2</span> Tujuan Pembelajaran</h2>
+      <ul class="objectives">
+        <li><span class="k">Tahu (Know)</span>Memahami kesinambungan alkitabiah karunia nubuat dari Yoel 2 dan Efesus 4 hingga tanda pengenal umat sisa dalam Wahyu 12:17 dan 19:10.</li>
+        <li><span class="k">Rasa (Feel)</span>Merasakan syukur bahwa Roh Kudus tidak meninggalkan gereja akhir zaman tanpa bimbingan, sekaligus rendah hati di bawah otoritas Alkitab.</li>
+        <li><span class="k">Lakukan (Do)</span>Membaca langsung satu pasal tulisan Roh Nubuat pekan ini dengan Alkitab terbuka di sebelahnya, lalu membagikan satu poin yang meninggikan Yesus kepada satu orang lain.</li>
+      </ul>
+    </section>
+
+    <section class="sec" data-hue="3" id="s3">
+      <h2><span class="num">3</span> Rencana Diskusi, 35 Menit</h2>
+      <div class="profile" data-label="Profil Kelas · Dewasa &amp; Dewasa Muda">
+        <ul>
+          <li><strong>Jangan berasumsi semua membaca:</strong> Selalu sertakan pengantar fakta singkat di dalam pertanyaan agar peserta muda maupun senior yang belum membuka buku pelajaran tetap bisa menjawab.</li>
+          <li><strong>Beri ruang pertanyaan kritis:</strong> Terima keraguan atau pertanyaan soal relevansi Ellen G. White tanpa nada membela diri; arahkan kembali ke teks Alkitab.</li>
+          <li><strong>Dorong suara lintas generasi:</strong> Mulai dengan respons cepat dalam 90 detik pertama agar dewasa muda dan orang tua sama-sama terlibat sejak awal.</li>
+        </ul>
+      </div>
+
+      <h3>Pembuka (Menit 0–3)</h3>
+      <p><strong>Tanyakan langsung untuk memancing suara:</strong> "Pernahkah Anda memakai langganan aplikasi, promo tiket, atau aturan kerja yang diam-diam punya <em>tanggal kedaluwarsa</em>? Angkat tangan jika pernah kaget saat fiturnya tiba-tiba mati."</p>
+      <p><strong>Sambungkan ke klaim pekan ini:</strong> Pelajaran Sabat Sore meminjam istilah hukum <em>sunset provision</em> (klausul matahari terbenam) untuk menanyakan satu hal pagi ini: apakah Allah menaruh tanggal kedaluwarsa pada karunia nubuat, atau justru menjanjikan pencurahannya menjelang kedatangan Yesus?</p>
+
+      <div class="tablewrap plan">
+        <table class="plan-t">
+          <thead>
+            <tr><th>Menit</th><th>Langkah</th><th>Catatan Pelaksanaan</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>0–3</td><td>Pembuka &amp; klaim pekan ini</td><td>Seseorang selain guru sudah berbicara sebelum menit ke-2.</td></tr>
+            <tr><td>3–6</td><td>Ayat Hafalan (<a class="v" data-v="Yl2:28,Yl2:29" data-ref="Yoel 2:28-29">Yl. 2:28, 29</a>)</td><td>Baca dari Alkitab. Tanya: siapa saja yang disebut menerima Roh Allah di ayat ini?</td></tr>
+            <tr class="key"><td>6–14</td><td><strong>Hari Pemikul Beban: Rabu (<a class="v" data-v="Why12:17" data-ref="Wahyu 12:17">Why. 12:17</a>; <a class="v" data-v="Why19:10" data-ref="Wahyu 19:10">19:10</a>)</strong></td><td><strong>Pertanyaan Besar 1.</strong> Mengurai makna "kesaksian Yesus" sebagai tanda pengenal umat sisa.</td></tr>
+            <tr class="key"><td>14–22</td><td><strong>Pertanyaan Besar Kedua: Kamis &amp; Selasa (<a class="v" data-v="Ef4:11,Ef4:12,Ef4:13,Ef4:14" data-ref="Efesus 4:11-14">Ef. 4:11–14</a>)</strong></td><td><strong>Pertanyaan Besar 2.</strong> Relevansi pelayanan Ellen G. White bagi generasi hari ini tanpa menggeser Alkitab.</td></tr>
+            <tr class="cut"><td>22–28</td><td>Survei Hari Lainnya (Minggu, Senin, Jumat)</td><td><em>Blok ini dipadatkan jika waktu terpotong.</em> Benang merah Hujan Awal ke Hujan Akhir dan misi.</td></tr>
+            <tr><td>28–33</td><td>Aplikasi Konkret</td><td>Tantangan nyata pekan ini (lihat Penutup). Jangan potong blok ini.</td></tr>
+            <tr><td>33–35</td><td>Ayat Kunci (<a class="v" data-v="Why19:10" data-ref="Wahyu 19:10">Why. 19:10</a>) &amp; Doa</td><td>Baca ulang Wahyu 19:10, satu kalimat penutup, doa komitmen misi.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Seluruh hari pelajaran (Minggu, Senin, Selasa, Rabu, Kamis, dan Jumat) telah dipetakan ke dalam blok rencana di atas.</p>
+
+      <h3>Penutup (Menit 28–35)</h3>
+      <div class="twomin" data-label="Tantangan diucapkan lantang">
+        "Pekan ini, jangan hanya membicarakan karunia nubuat sebagai doktrin sejarah; pilih satu pasal dari tulisan Ellen G. White, baca bersama Alkitab Anda terbuka, dan bagikan satu hal tentang kasih Yesus yang Anda temukan kepada satu teman atau anggota keluarga."
+      </div>
+      <div class="howto" data-label="Cara menjalankannya">
+        Pada menit 33–35, minta satu peserta membacakan kembali <a class="v" data-v="Why19:10" data-ref="Wahyu 19:10">Wahyu 19:10</a> dari Alkitabnya, lalu tutup dengan doa singkat.
+      </div>
+    </section>
+
+    <section class="sec" data-hue="4" id="s4">
+      <h2><span class="num">4</span> Peta Hari demi Hari</h2>
+      <p class="note">Ringkasan Komentar Guru resmi dan majalah Advent di bawah ini disajikan sebagai parafrase atau terjemahan kerja di samping teks Inggris aslinya.</p>
+      <div class="tablewrap">
+        <table>
+          <thead><tr><th>Hari</th><th>Judul Pelajaran</th><th>Ayat Utama</th><th>Masuk Blok</th></tr></thead>
+          <tbody>
+            <tr><td>Minggu (13 Des)</td><td>Janji Yoel</td><td><a class="v" data-v="Yl2:28,Yl2:29,Yl2:30,Yl2:31,Yl2:32" data-ref="Yoel 2:28-32">Yl. 2:28–32</a>; <a class="v" data-v="Mat24:29" data-ref="Matius 24:29">Mat. 24:29</a></td><td>Blok 22–28 &amp; 3–6</td></tr>
+            <tr><td>Senin (14 Des)</td><td>Pentakosta</td><td><a class="v" data-v="Kis2:1,Kis2:2,Kis2:3,Kis2:4,Kis2:5,Kis2:6,Kis2:7,Kis2:8,Kis2:9,Kis2:10,Kis2:11,Kis2:12,Kis2:13,Kis2:14,Kis2:15,Kis2:16,Kis2:17,Kis2:18,Kis2:19,Kis2:20,Kis2:21" data-ref="Kisah Para Rasul 2:1-21">Kis. 2:1–21</a>, <a class="v" data-v="Kis2:37,Kis2:38,Kis2:39" data-ref="Kisah Para Rasul 2:37-39">37–39</a></td><td>Blok 22–28 (Survei)</td></tr>
+            <tr><td>Selasa (15 Des)</td><td>Karunia-Karunia Roh</td><td><a class="v" data-v="Ef4:11,Ef4:12,Ef4:13,Ef4:14" data-ref="Efesus 4:11-14">Ef. 4:11–14</a>; <a class="v" data-v="Yes8:20" data-ref="Yesaya 8:20">Yes. 8:20</a></td><td>Blok 14–22 (Pengantar)</td></tr>
+            <tr class="key"><td>Rabu (16 Des)</td><td>Umat Sisa Akhir Zaman</td><td><a class="v" data-v="Why12:17" data-ref="Wahyu 12:17">Why. 12:17</a>; <a class="v" data-v="Why19:10" data-ref="Wahyu 19:10">19:10</a>; <a class="v" data-v="Why22:8,Why22:9" data-ref="Wahyu 22:8-9">22:8–9</a></td><td><strong>Blok 6–14 (Pemikul Beban)</strong></td></tr>
+            <tr class="key"><td>Kamis (17 Des)</td><td>Manifestasi Modern</td><td><a class="v" data-v="Kis2:36,Kis2:37,Kis2:38,Kis2:39,Kis2:40,Kis2:41,Kis2:42" data-ref="Kisah Para Rasul 2:36-42">Kis. 2:36–42</a></td><td><strong>Blok 14–22 (Pertanyaan 2)</strong></td></tr>
+            <tr><td>Jumat (18 Des)</td><td>Semua tentang Misi</td><td><a class="v" data-v="Yes30:21" data-ref="Yesaya 30:21">Yes. 30:21</a>; <a class="v" data-v="Why12:17" data-ref="Wahyu 12:17">Why. 12:17</a></td><td>Blok 22–28 &amp; 28–33</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="day">
+        <h3>Minggu, 13 Desember: Janji Yoel</h3>
+        <p class="when">Fungsi: Menempatkan pencurahan Roh Kudus dan karunia nubuat dalam kerangka akhir zaman sebelum "hari TUHAN yang hebat dan dahsyat".</p>
+        <p class="refs"><a class="v" data-v="Yl2:28,Yl2:29,Yl2:30,Yl2:31,Yl2:32" data-ref="Yoel 2:28-32">Yl. 2:28–32</a> · <a class="v" data-v="Mat24:29" data-ref="Matius 24:29">Mat. 24:29</a></p>
+        <h4>Poin Pegangan</h4>
+        <ul>
+          <li>Nubuat klasik berbicara soal bangsa konkret, sedangkan nubuat apokaliptis memakai tanda kosmis; <a class="v" data-v="Yl2:30,Yl2:31" data-ref="Yoel 2:30-31">Yl. 2:30–31</a> sejajar dengan tanda matahari dan bulan di <a class="v" data-v="Mat24:29" data-ref="Matius 24:29">Mat. 24:29</a>.</li>
+          <li>Karunia nubuat di <a class="v" data-v="Yl2:28,Yl2:29" data-ref="Yoel 2:28-29">Yl. 2:28–29</a> bersifat inklusif: anak laki-laki dan perempuan, tua dan muda, bahkan hamba-hamba.</li>
+        </ul>
+        <h4>Kutipan untuk Hari Ini</h4>
+        <blockquote class="cited" data-label="Komentar Guru Resmi · Parafrase">
+          Kitab Suci tidak memberi bukti bahwa karunia nubuat berhenti saat kanon Alkitab selesai; Yoel 2:28 mengaitkannya langsung dengan "hari TUHAN yang hebat dan dahsyat" (Yl. 2:31), dan peringatan Yesus tentang nabi palsu (Mat. 24:11, 24) mengandaikan hadirnya nabi sejati pada masa yang sama.
+        </blockquote>
+        <p class="note">Gunakan di blok survei untuk mematahkan anggapan bahwa karunia rohani berhenti pada abad pertama.</p>
+        <div class="twomin" data-label="Bawa pulang">
+          "Nubuat Yoel membuktikan bahwa Allah tidak menutup mulut-Nya setelah para rasul tiada; Ia justru menjanjikan suara kenabian yang paling kuat menjelang hari kedatangan-Nya."
+        </div>
+        <div class="howto" data-label="Cara menjalankannya">
+          Survei cepat di blok 22–28; tunjukkan paralel tanda kosmis Yoel 2:30–31 dengan Matius 24:29 tanpa berdebat panjang soal kronologi.
+        </div>
+        <p><strong>Pertanyaan cadangan:</strong> "Jika Allah berjanji mencurahkan Roh-Nya atas 'tua dan muda, laki-laki dan perempuan' dalam Yoel 2:28, hambatan apa yang sering membuat kita membatasi siapa yang bisa dipakai Tuhan di jemaat lokal kita?"</p>
+      </div>
+
+      <div class="day">
+        <h3>Senin, 14 Desember: Pentakosta</h3>
+        <p class="when">Fungsi: Menunjukkan bahwa Pentakosta adalah "hujan awal" dari Yoel 2 yang memanggil kepada pertobatan dan menunjuk kepada "hujan akhir".</p>
+        <p class="refs"><a class="v" data-v="Kis2:1,Kis2:2,Kis2:3,Kis2:4,Kis2:14,Kis2:15,Kis2:16,Kis2:17,Kis2:18,Kis2:19,Kis2:20,Kis2:21" data-ref="Kisah Para Rasul 2:1-21">Kis. 2:1–21</a> · <a class="v" data-v="Kis2:37,Kis2:38,Kis2:39" data-ref="Kisah Para Rasul 2:37-39">Kis. 2:37–39</a></p>
+        <h4>Poin Pegangan</h4>
+        <ul>
+          <li>Petrus mengutip Yoel 2 secara utuh; gelapnya matahari saat penyaliban memberi konteks langsung, tetapi penggenapan apokaliptisnya masih menanti akhir zaman.</li>
+          <li>Nabi Alkitab tidak sekadar meramal masa depan, melainkan memanggil hati kepada pertobatan dan baptisan dalam Yesus (<a class="v" data-v="Kis2:37,Kis2:38" data-ref="Kisah Para Rasul 2:37-38">Kis. 2:37–38</a>).</li>
+        </ul>
+        <h4>Kutipan untuk Hari Ini</h4>
+        <blockquote class="cited" data-label="Ministry Magazine · Parafrase">
+          Artikel-artikel di <em>Ministry Magazine</em> menyoroti penggenapan ganda Yoel 2:28: Pentakosta adalah "hujan awal" yang menumbuhkan benih Injil, sementara "hujan akhir" dicurahkan untuk mematangkan tuaian dan mengumandangkan seruan nyaring menjelang krisis akhir, dengan syarat rohani yang sama yakni pertobatan dan doa yang bersatu.
+        </blockquote>
+        <p class="note">Gunakan di blok survei untuk menghubungkan doktrin Hujan Akhir dengan kesiapan hati.</p>
+        <div class="twomin" data-label="Bawa pulang">
+          "Pentakosta membuktikan bahwa tujuan utama Roh Nubuat bukanlah membuat kita takjub dengan masa depan, melainkan menuntun hati kita kepada pertobatan dan baptisan dalam Yesus."
+        </div>
+        <div class="howto" data-label="Cara menjalankannya">
+          Hubungkan singkat Pentakosta = Hujan Awal dan Akhir Zaman = Hujan Akhir; hindari perdebatan panjang soal bahasa roh.
+        </div>
+        <p><strong>Pertanyaan cadangan:</strong> "Orang banyak di Yerusalem mengira para rasul mabuk saat melihat karya Roh Kudus (Kis. 2:13). Mengapa manusia modern pun sering mencari penjelasan sinis ketika berhadapan dengan karya rohani Allah?"</p>
+      </div>
+
+      <div class="day">
+        <h3>Selasa, 15 Desember: Karunia-Karunia Roh</h3>
+        <p class="when">Fungsi: Menunjukkan posisi sentral karunia nubuat di keempat daftar karunia Perjanjian Baru beserta tolok ukur pengujinya.</p>
+        <p class="refs"><a class="v" data-v="Ef4:11,Ef4:12,Ef4:13,Ef4:14" data-ref="Efesus 4:11-14">Ef. 4:11–14</a> · <a class="v" data-v="Yes8:20" data-ref="Yesaya 8:20">Yes. 8:20</a> · <a class="v" data-v="Mat7:15,Mat7:16,Mat7:17,Mat7:18,Mat7:19,Mat7:20" data-ref="Matius 7:15-20">Mat. 7:15–20</a></p>
+        <h4>Poin Pegangan</h4>
+        <ul>
+          <li>Nubuat adalah satu-satunya karunia yang muncul di keempat daftar karunia PB (Rm. 12; 1 Kor. 12:8–10; 1 Kor. 12:28; Ef. 4:11).</li>
+          <li>Batas waktu karunia rohani di <a class="v" data-v="Ef4:13" data-ref="Efesus 4:13">Ef. 4:13</a> adalah kedewasaan penuh sesuai kepenuhan Kristus.</li>
+        </ul>
+        <h4>Kutipan untuk Hari Ini</h4>
+        <blockquote class="cited" data-label="Komentar Guru Resmi · Parafrase">
+          Dalam Efesus 4:12–13, Paulus menegaskan bahwa karunia rohani diberikan untuk memperlengkapi orang kudus sampai kita mencapai kesatuan iman dan kedewasaan penuh; tujuan itu baru tercapai penuh saat Kristus datang kembali.
+        </blockquote>
+        <p class="note">Jadikan ayat ini pengantar singkat menuju Pertanyaan Besar 2.</p>
+        <div class="twomin" data-label="Bawa pulang">
+          "Alkitab tidak menyuruh kita menelan mentah-mentah setiap klaim rohani, tetapi juga melarang kita menutup pintu bagi karunia nubuat sebelum gereja mencapai kedewasaan penuh di dalam Kristus."
+        </div>
+        <div class="howto" data-label="Cara menjalankannya">
+          Gunakan batas waktu Efesus 4:13 sebagai jembatan masuk ke diskusi Pertanyaan Besar 2.
+        </div>
+        <p><strong>Pertanyaan cadangan:</strong> "Efesus 4:14 menyebut tujuan karunia rohani adalah agar kita tidak diombang-ambingkan oleh 'rupa-rupa angin pengajaran'. Tren rohani apa yang paling sering menggoyang orang Kristen muda saat ini?"</p>
+      </div>
+
+      <div class="day">
+        <h3>Rabu, 16 Desember: Umat Sisa Akhir Zaman</h3>
+        <p class="when">Fungsi: Membuktikan bahwa "kesaksian Yesus" di Wahyu 12:17 adalah karunia nubuat ("roh nubuat", Why. 19:10) yang dipercayakan kepada umat sisa.</p>
+        <p class="refs"><a class="v" data-v="Why12:17" data-ref="Wahyu 12:17">Why. 12:17</a> · <a class="v" data-v="Why19:10" data-ref="Wahyu 19:10">Why. 19:10</a> · <a class="v" data-v="Why22:8,Why22:9" data-ref="Wahyu 22:8-9">Why. 22:8–9</a></p>
+        <h4>Poin Pegangan</h4>
+        <ul>
+          <li>Paralel "perintah Allah" dan "kesaksian Yesus" menunjukkan Yesus sebagai pemberi kesaksian itu melalui Roh Nubuat.</li>
+          <li>Kata Yunani untuk "memiliki" berarti penatalayanan pribadi: tidak semua orang menjadi nabi, tetapi seluruh umat sisa memelihara bimbingan-Nya.</li>
+        </ul>
+        <h4>Kutipan untuk Hari Ini</h4>
+        <p class="note">Mulai dengan kutipan Pfandl dari <em>Adventist Review</em> untuk latar bahasa, lalu gunakan ringkasan Stefanovic jika kelas menanyakan tata bahasa Yunani.</p>
+        <div class="bq">
+          <div class="tabs"><button type="button" class="on" data-t="en">English</button><button type="button" data-t="id">Terjemahan Kerja</button></div>
+          <div class="lang" data-l="en">
+            <blockquote class="cited" data-label="Adventist Review · Gerhard Pfandl">
+              "The term 'spirit of prophecy' occurs only once in the Bible, namely in Revelation 19:10; but the readers in John's days knew exactly what John meant by this phrase. They were familiar with this expression, which was frequently used in the Aramaic translation of the Old Testament [the Targums]."
+            </blockquote>
+            <p class="note">Gerhard Pfandl, "The Testimony of Jesus", <em>Adventist Review</em>, 1 Oktober 2018.</p>
+          </div>
+          <div class="lang" data-l="id">
+            <blockquote class="cited" data-label="Terjemahan Kerja">
+              "Istilah 'roh nubuat' hanya muncul satu kali di Alkitab, yaitu dalam Wahyu 19:10; tetapi para pembaca pada zaman Yohanes tahu persis apa yang dimaksudkannya. Mereka akrab dengan ungkapan ini, yang sering digunakan dalam terjemahan bahasa Aram Perjanjian Lama [Targum]."
+            </blockquote>
+            <p class="note">Terjemahan kerja dari artikel <em>Adventist Review</em>, 1 Oktober 2018.</p>
+          </div>
+        </div>
+        <div class="bq">
+          <div class="tabs"><button type="button" class="on" data-t="en">English</button><button type="button" data-t="id">Terjemahan Kerja</button></div>
+          <div class="lang" data-l="en">
+            <blockquote class="cited" data-label="Adventist Review · Gerhard Pfandl">
+              "In the book of Revelation, therefore, the remnant church in the time of the end is said to have 'the testimony of Jesus Christ' (12:17), which John explains is the 'spirit of prophecy' (Rev. 19:10)... Hence we should not be surprised to find that God in modern times has called and may yet call individuals to be His prophets. Seventh-day Adventists believe that Ellen G. White had the genuine prophetic gift."
+            </blockquote>
+            <p class="note">Gerhard Pfandl, "God's Enduring Gift of Prophecy", <em>Adventist Review</em>, 1 Juni 2018.</p>
+          </div>
+          <div class="lang" data-l="id">
+            <blockquote class="cited" data-label="Terjemahan Kerja">
+              "Oleh karena itu, dalam kitab Wahyu, gereja sisa pada akhir zaman dikatakan memiliki 'kesaksian Yesus Kristus' (12:17), yang dijelaskan Yohanes sebagai 'roh nubuat' (Why. 19:10)... Maka kita tidak perlu heran jika Allah pada zaman modern telah memanggil dan dapat memanggil individu sebagai nabi-Nya. Umat Masehi Advent Hari Ketujuh percaya bahwa Ellen G. White memiliki karunia nubuat yang sejati."
+            </blockquote>
+            <p class="note">Terjemahan kerja dari artikel <em>Adventist Review</em>, 1 Juni 2018.</p>
+          </div>
+        </div>
+        <blockquote class="cited" data-label="Komentar Guru &amp; Ranko Stefanovic · Parafrase">
+          Studi konteks Yunani Wahyu 12:17, 19:10, dan 22:9 memastikan "kesaksian Yesus" menunjuk pada manifestasi karunia nubuat di dalam umat sisa; kata "memiliki" berarti kepemilikan dan penatalayanan pribadi dari setiap anggota jemaat.
+        </blockquote>
+        <div class="twomin" data-label="Bawa pulang">
+          "Memiliki 'kesaksian Yesus' bukan sekadar menyimpan buku-buku Roh Nubuat di rak rumah kita, melainkan membiarkan suara Yesus menegur, menuntun, dan memelihara kesetiaan kita di tengah tekanan akhir zaman."
+        </div>
+        <div class="howto" data-label="Cara menjalankannya">
+          Anda memiliki 8 menit di blok ini (menit 6–14). Baca Wahyu 12:17, 19:10, dan 22:8–9 langsung dari Alkitab bersama kelas, lalu ajukan Pertanyaan Besar 1 dan beri jeda hening 5 detik sebelum menerima jawaban.
+        </div>
+        <p><strong>Pertanyaan cadangan:</strong> "Malaikat di Wahyu 19:10 dan 22:9 menolak disembah Yohanes dan mengarahkan penyembahan kepada Allah. Apa bahayanya jika kita mengagumi utusan Tuhan hingga melupakan siapa yang mengutusnya?"</p>
+      </div>
+
+      <div class="day">
+        <h3>Kamis, 17 Desember: Manifestasi Modern</h3>
+        <p class="when">Fungsi: Menghubungkan pola Pentakosta (meninggikan Yesus, memanggil pertobatan, menggerakkan misi) dengan ciri pelayanan Ellen G. White.</p>
+        <p class="refs"><a class="v" data-v="Kis2:36,Kis2:37,Kis2:38,Kis2:39,Kis2:40,Kis2:41,Kis2:42" data-ref="Kisah Para Rasul 2:36-42">Kis. 2:36–42</a></p>
+        <h4>Poin Pegangan</h4>
+        <ul>
+          <li>Khotbah Petrus di Pentakosta berpusat pada Kristus yang disalibkan dan bangkit, menuntun 3.000 jiwa kepada pertobatan.</li>
+          <li>Tiga ciri utusan akhir zaman: meninggikan Yesus dan Alkitab, memanggil kepada pertobatan, dan menggerakkan gereja untuk misi.</li>
+        </ul>
+        <h4>Kutipan untuk Hari Ini</h4>
+        <div class="bq">
+          <div class="tabs"><button type="button" class="on" data-t="en">English</button><button type="button" data-t="id">Terjemahan Kerja</button></div>
+          <div class="lang" data-l="en">
+            <blockquote class="egw" data-label="Roh Nubuat · The Great Controversy">
+              "As the 'former rain' was given, in the outpouring of the Holy Spirit at the opening of the gospel, to cause the upspringing of the precious seed, so the 'latter rain' will be given at its close for the ripening of the harvest."
+            </blockquote>
+            <p class="note">Ellen G. White, <em>The Great Controversy</em>, hlm. 611 (verbatim).</p>
+          </div>
+          <div class="lang" data-l="id">
+            <blockquote class="egw" data-label="Terjemahan Kerja · Roh Nubuat">
+              "Sebagaimana 'hujan awal' diberikan dalam pencurahan Roh Kudus pada permulaan Injil untuk menumbuhkan benih yang berharga itu, demikianlah 'hujan akhir' akan diberikan pada penutupnya untuk mematangkan tuaian."
+            </blockquote>
+            <p class="note">Terjemahan kerja dari <em>The Great Controversy</em>, hlm. 611.</p>
+          </div>
+        </div>
+        <blockquote class="cited" data-label="Adventist World · Parafrase">
+          Publikasi resmi <em>Adventist World</em> menegaskan bahwa tulisan Ellen G. White bukanlah Alkitab kedua, melainkan "terang yang lebih kecil" (<em>lesser light</em>) yang fungsinya menuntun orang percaya kembali kepada "terang yang lebih besar" (<em>greater light</em>), yaitu Alkitab, serta mengobarkan misi pekabaran tiga malaikat.
+        </blockquote>
+        <p class="note">Gunakan di Pertanyaan Besar 2 saat menjawab keraguan generasi muda soal hubungan Alkitab dan Ellen G. White.</p>
+        <div class="twomin" data-label="Bawa pulang">
+          "Ukuran sejati dari setiap manifestasi Roh Kudus bukanlah sensasi mukjizatnya, melainkan apakah ia membuat Yesus semakin besar, dosa semakin nyata, dan hati kita semakin rindu menyelamatkan jiwa."
+        </div>
+        <div class="howto" data-label="Cara menjalankannya">
+          Ini inti Pertanyaan Besar 2 (menit 14–22). Jangan habiskan waktu membela seluruh sejarah Ellen White; fokus pada tiga ukuran pelayanan kenabian yang alkitabiah.
+        </div>
+        <p><strong>Pertanyaan cadangan:</strong> "Jika tulisan Ellen G. White disebut 'terang yang lebih kecil' untuk menuntun kita kepada Alkitab, mengapa terkadang ada orang Kristen yang memakai kutipannya sebagai alat menghakimi?"</p>
+      </div>
+    </section>
+
+    <section class="sec" data-hue="5" id="s5">
+      <h2><span class="num">5</span> Dua Pertanyaan yang Layak Diberi Waktu Penuh</h2>
+      <div class="qbig">
+        <p class="setup" data-label="Pengantar · Rabu (Menit 6–14)">Dalam Wahyu 12:17, umat sisa akhir zaman dikenali lewat dua tanda: menuruti hukum-hukum Allah dan memiliki "kesaksian Yesus". Di Wahyu 19:10, malaikat menjelaskan bahwa "kesaksian Yesus adalah roh nubuat", dan di Wahyu 22:9 ia menyebut pemilik kesaksian itu "para nabi".</p>
+        <p class="ask">"Jika di gereja kita sudah memiliki Alkitab yang lengkap dari Kejadian sampai Wahyu, mengapa menurut Anda Yesus masih menganggap gereja akhir zaman perlu dilengkapi dengan 'roh nubuat' untuk menghadapi naga di Wahyu 12:17?"</p>
+        <h4>Mengapa Ini Penting</h4>
+        <p>Memaksa kelas melampaui hafalan doktrin ("kesaksian Yesus = Ellen White") menuju pemahaman teologis mengapa gereja akhir zaman membutuhkan bimbingan kenabian yang hidup.</p>
+        <h4>Jawaban yang Mungkin Muncul</h4>
+        <ul>
+          <li>Jawaban hafalan: "Karena kita butuh bimbingan Ellen White."</li>
+          <li>Jawaban kritis: "Sebenarnya Alkitab sudah cukup, mungkin hanya sebagai penjelas saja."</li>
+          <li>Jawaban mendalam: "Krisis akhir zaman membawa tantangan baru yang membutuhkan penerapan prinsip Alkitab yang tajam dari Yesus sendiri."</li>
+        </ul>
+        <h4>Cara Menjaga Tetap Terbuka</h4>
+        <p>Jika ada yang langsung menutup dengan nama tokoh, katakan: "Mari kita tahan nama tokohnya dua menit: dari teks Wahyu 12:17 sendiri, bahaya apa yang sedang dihadapi umat Allah sehingga Yesus perlu mengirimkan kesaksian kenabian?"</p>
+      </div>
+
+      <div class="qbig">
+        <p class="setup" data-label="Pengantar · Kamis &amp; Jumat (Menit 14–22)">Pelajaran Jumat mencatat bahwa cara paling efektif membuat Ellen G. White tidak relevan adalah memisahkan generasi sekarang dari membaca tulisannya sendiri. Kata "memiliki" di Wahyu 12:17 juga berarti tanggung jawab penatalayanan pribadi.</p>
+        <p class="ask">"Sejujurnya, apa yang paling sering membuat kita—baik yang dewasa maupun yang muda—merasa segan atau berjarak untuk membaca tulisan Roh Nubuat secara langsung, dan langkah apa yang bisa membuatnya terasa menuntun kepada Yesus, bukan terasa seperti daftar aturan?"</p>
+        <h4>Mengapa Ini Penting</h4>
+        <p>Menyentuh akar jarak antara generasi muda dan tulisan Roh Nubuat tanpa saling menyalahkan, lalu mengembalikannya kepada Kristus.</p>
+        <h4>Jawaban yang Mungkin Muncul</h4>
+        <ul>
+          <li>"Bahasa terjemahannya terasa berat dan kuno."</li>
+          <li>"Sering dikutip sepenggal-sepenggal untuk menyalahkan orang lain."</li>
+          <li>"Tidak tahu harus mulai membaca dari buku yang mana."</li>
+        </ul>
+        <h4>Cara Menjaga Tetap Terbuka</h4>
+        <p>Arahkan kembali ke <a class="v" data-v="Ef4:12,Ef4:13" data-ref="Efesus 4:12-13">Efesus 4:12–13</a>: "Bagaimana jadinya jika setiap kali kita membaca satu halaman Roh Nubuat, pertanyaan pertama kita bukanlah 'aturan apa yang harus saya patuhi', melainkan 'bagaimana bacaan ini meninggikan kasih Yesus'?"</p>
+      </div>
+    </section>
+
+    <section class="sec" data-hue="6" id="s6">
+      <h2><span class="num">6</span> Latar Belakang yang Belum Dimiliki Kelas</h2>
+      <ol>
+        <li><strong>Targum dan Frasa "Roh Nubuat" (<a class="v" data-v="Why19:10" data-ref="Wahyu 19:10">Why. 19:10</a>):</strong> Frasa ini hanya muncul sekali di Alkitab, namun menurut riset Gerhard Pfandl (<em>Adventist Review</em>, 2018), pembaca abad pertama akrab dengannya karena dalam <em>Targum</em> (terjemahan Aram PL di sinagoga), "roh nubuat" menunjuk pada Roh Kudus yang mengilhami para nabi.</li>
+        <li><strong>Tata Bahasa Yunani Genitif Subjektif (<a class="v" data-v="Why12:17" data-ref="Wahyu 12:17">Why. 12:17</a>):</strong> Sebagaimana "perintah Allah" berarti perintah yang berasal dari Allah, "kesaksian Yesus" sejajar sebagai kesaksian yang diberikan oleh Yesus sendiri kepada gereja-Nya melalui karunia nubuat.</li>
+        <li><strong>Pola Hujan Awal dan Hujan Akhir (<a class="v" data-v="Yl2:28,Yl2:29" data-ref="Yoel 2:28-29">Yl. 2:23–29</a>):</strong> Di Israel, hujan awal (musim gugur) menumbuhkan benih yang baru ditabur, sedangkan hujan akhir (musim semi) mematangkan bulir sebelum panen. Roh Kudus di Pentakosta adalah hujan awal; pencurahan akhir zaman adalah hujan akhir untuk mematangkan tuaian misi.</li>
+      </ol>
+    </section>
+
+    <section class="sec" data-hue="7" id="s7">
+      <h2><span class="num">7</span> Ellen G. White untuk Pekan Ini</h2>
+      <p>Bacaan Jumat (18 Desember) merujuk pada <em>Gospel Workers</em> hlm. 156–157, <em>Evangelism</em> hlm. 113, 115, dan <em>Manuscript 31, 1890</em>. Jika hanya ada waktu untuk satu kutipan yang dibaca lantang di kelas, pilih paragraf di bawah ini dan berhenti membaca tepat setelah kalimat tentang Kalvari.</p>
+      <div class="bq">
+        <div class="tabs"><button type="button" class="on" data-t="en">English</button><button type="button" data-t="id">Terjemahan Kerja</button></div>
+        <div class="lang" data-l="en">
+          <blockquote class="egw" data-label="Roh Nubuat · Gospel Workers">
+            "Of all professing Christians, Seventh-day Adventists should be foremost in uplifting Christ before the world. The proclamation of the third angel's message calls for the presentation of the Sabbath truth. This truth, with others included in the message, is to be proclaimed; but the great center of attraction, Christ Jesus, must not be left out. It is at the cross of Christ that mercy and truth meet together, and righteousness and peace kiss each other. The sinner must be led to look to Calvary; with the simple faith of a little child he must trust in the merits of the Saviour, accepting His righteousness, believing in His mercy."
+          </blockquote>
+          <p class="note">Ellen G. White, <em>Gospel Workers</em>, hlm. 156–157 (verbatim).</p>
+        </div>
+        <div class="lang" data-l="id">
+          <blockquote class="egw" data-label="Terjemahan Kerja · Roh Nubuat">
+            "Dari semua orang yang mengaku Kristen, umat Masehi Advent Hari Ketujuh haruslah yang terdepan dalam meninggikan Kristus di hadapan dunia. Pemberitaan pekabaran malaikat ketiga menuntut penyajian kebenaran Sabat. Kebenaran ini, bersama kebenaran lain yang termasuk dalam pekabaran itu, harus diberitakan; tetapi pusat daya tarik yang besar, Kristus Yesus, tidak boleh ditinggalkan. Di kayu salib Kristuslah kasih dan kesetiaan bertemu, keadilan dan damai sejahtera bercium-ciuman. Orang berdosa harus dituntun untuk memandang ke Kalvari; dengan iman yang sederhana dari seorang anak kecil ia harus memercayai jasa-jasa Juruselamat, menerima kebenaran-Nya, memercayai belas kasihan-Nya."
+          </blockquote>
+          <p class="note">Terjemahan kerja mengikuti naskah Pelajaran Sekolah Sabat Bahasa Indonesia (bukan edisi cetak tersendiri).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" data-hue="8" id="s8">
+      <h2><span class="num">8</span> Menangani Bagian Sulit</h2>
+      <div class="tonight" data-label="Sebelum Kelas">
+        Baca kembali <a class="v" data-v="Yl2:28,Yl2:29,Yl2:30,Yl2:31,Yl2:32" data-ref="Yoel 2:28-32">Yoel 2:28–32</a>, <a class="v" data-v="Why12:17" data-ref="Wahyu 12:17">Wahyu 12:17</a>, dan <a class="v" data-v="Why19:10" data-ref="Wahyu 19:10">Wahyu 19:10</a> malam ini agar Anda siap merespons keberatan berikut dengan tenang dari Alkitab.
+      </div>
+      <div class="hard">
+        <p class="push">"Bukankah setelah Alkitab selesai ditulis, karunia nubuat sudah berhenti?" (Ibr. 1:1–2)</p>
+        <p>Ibrani 1:1–2 menegaskan keunggulan wahyu Allah di dalam Yesus Kristus, bukan penghapusan karunia nubuat. Setelah kenaikan Yesus, Kisah Para Rasul mencatat para nabi di gereja mula-mula (Agabus, anak-anak Filipus), dan Paulus memerintahkan jemaat untuk menguji nubuat, bukan meremehkannya.</p>
+      </div>
+      <div class="hard">
+        <p class="push">"Apakah orang Advent menjadikan tulisan Ellen G. White sebagai 'Alkitab kedua'?"</p>
+        <p>Tidak. <a class="v" data-v="Yes8:20" data-ref="Yesaya 8:20">Yesaya 8:20</a> dan <a class="v" data-v="Mat7:15,Mat7:16,Mat7:17,Mat7:18,Mat7:19,Mat7:20" data-ref="Matius 7:15-20">Matius 7:15–20</a> menempatkan Alkitab sebagai tolok ukur tertinggi yang menguji setiap nabi. Dalam Alkitab sendiri ada nabi-nabi sejati (seperti Natan, Agabus, Yohanes Pembaptis) yang pesannya berwibawa tanpa masuk menjadi kitab kanon baru.</p>
+      </div>
+      <div class="hard">
+        <p class="push">"Tulisan abad ke-19 terasa kuno bagi generasi digital."</p>
+        <p>Bedakan antara <em>prinsip rohani yang abadi</em> (kesehatan sebagai bait Roh Kudus, integritas, meninggikan Kristus, urgensi misi) dan <em>ilustrasi konteks abad ke-19</em>, sama seperti kita membaca surat Paulus kepada jemaat Korintus.</p>
+      </div>
+    </section>
+
+    <section class="sec apx" id="apxa">
+      <h2><span class="num">A</span> Lampiran A: Seluruh Teks Alkitab (Terjemahan Baru)</h2>
+      <h3>Ayat Hafalan dan Ayat Kunci</h3>
+      <div class="passage">
+        <p><strong>Yoel 2:28–32:</strong> <b>28</b> "Kemudian dari pada itu akan terjadi, bahwa Aku akan mencurahkan Roh-Ku ke atas semua manusia, maka anak-anakmu laki-laki dan perempuan akan bernubuat; orang-orangmu yang tua akan mendapat mimpi, teruna-terunamu akan mendapat penglihatan-penglihatan. <b>29</b> Juga ke atas hamba-hambamu laki-laki dan perempuan akan Kucurahkan Roh-Ku pada hari-hari itu. <b>30</b> Aku akan mengadakan mujizat-mujizat di langit dan di bumi: darah dan api dan gumpalan-gumpalan asap. <b>31</b> Matahari akan berubah menjadi gelap gulita dan bulan menjadi darah sebelum datangnya hari TUHAN yang hebat dan dahsyat itu. <b>32</b> Dan barangsiapa yang berseru kepada nama TUHAN akan diselamatkan, sebab di gunung Sion dan di Yerusalem akan ada keselamatan, seperti yang telah difirmankan TUHAN; dan setiap orang yang dipanggil TUHAN akan termasuk orang-orang yang terlepas."</p>
+        <p><strong>Wahyu 12:17:</strong> <b>17</b> Maka marahlah naga itu kepada perempuan itu, lalu pergi memerangi keturunannya yang lain, yang menuruti hukum-hukum Allah dan memiliki kesaksian Yesus.</p>
+        <p><strong>Wahyu 19:10:</strong> <b>10</b> Maka tersungkurlah aku di depan kakinya untuk menyembah dia, tetapi ia berkata kepadaku: "Janganlah berbuat demikian! Aku adalah hamba, sama dengan engkau dan saudara-saudaramu, yang memiliki kesaksian Yesus. Sembahlah Allah! Karena kesaksian Yesus adalah roh nubuat."</p>
+        <p><strong>Wahyu 22:8–9:</strong> <b>8</b> Dan aku, Yohanes, akulah yang telah mendengar dan melihat semuanya itu. Dan setelah aku mendengar dan melihatnya, aku tersungkur di depan kaki malaikat, yang telah menunjukkan semuanya itu kepadaku, untuk menyembahnya. <b>9</b> Tetapi ia berkata kepadaku: "Jangan berbuat demikian! Aku adalah hamba, sama seperti engkau dan saudara-saudaramu, para nabi dan semua mereka yang menuruti segala perkataan kitab ini. Sembahlah Allah!"</p>
+      </div>
+
+      <h3>Bacaan Utama Pelajaran</h3>
+      <div class="passage">
+        <p><strong>Kisah Para Rasul 2:1–21:</strong> <b>1</b> Ketika tiba hari Pentakosta, semua orang percaya berkumpul di satu tempat. <b>2</b> Tiba-tiba turunlah dari langit suatu bunyi seperti tiupan angin keras yang memenuhi seluruh rumah, di mana mereka duduk; <b>3</b> dan tampaklah kepada mereka lidah-lidah seperti nyala api yang bertebaran dan hinggap pada mereka masing-masing. <b>4</b> Maka penuhlah mereka dengan Roh Kudus, lalu mereka mulai berkata-kata dalam bahasa-bahasa lain, seperti yang diberikan oleh Roh itu kepada mereka untuk mengatakannya. <b>5</b> Waktu itu di Yerusalem diam orang-orang Yahudi yang saleh dari segala bangsa di bawah kolong langit. <b>6</b> Ketika turun bunyi itu, berkerumunlah orang banyak. Mereka bingung karena mereka masing-masing mendengar rasul-rasul itu berkata-kata dalam bahasa mereka sendiri. <b>7</b> Mereka semua tercengang-cengang dan heran, lalu berkata: "Bukankah mereka semua yang berkata-kata itu orang Galilea? <b>8</b> Bagaimana mungkin kita masing-masing mendengar mereka berkata-kata dalam bahasa kita sendiri, yaitu bahasa yang kita pakai di negeri asal kita: <b>9</b> kita orang Partia, Media, Elam, penduduk Mesopotamia, Yudea dan Kapadokia, Pontus dan Asia, <b>10</b> Frigia dan Pamfilia, Mesir dan daerah-daerah Libia yang berdekatan dengan Kirene, pendatang-pendatang dari Roma, <b>11</b> baik orang Yahudi maupun penganut agama Yahudi, orang Kreta dan orang Arab, kita mendengar mereka berkata-kata dalam bahasa kita sendiri tentang perbuatan-perbuatan besar yang dilakukan Allah." <b>12</b> Mereka semuanya tercengang-cengang dan sangat termangu-mangu sambil berkata seorang kepada yang lain: "Apakah artinya ini?" <b>13</b> Tetapi orang lain menyindir: "Mereka sedang mabuk oleh anggur manis." <b>14</b> Maka bangkitlah Petrus berdiri dengan kesebelas rasul itu, dan dengan suara nyaring ia berkata kepada mereka: "Hai kamu orang Yahudi dan kamu semua yang tinggal di Yerusalem, ketahuilah dan camkanlah perkataanku ini. <b>15</b> Orang-orang ini tidak mabuk seperti yang kamu sangka, karena hari baru pukul sembilan, <b>16</b> tetapi itulah yang difirmankan Allah dengan perantaraan nabi Yoel: <b>17</b> Akan terjadi pada hari-hari terakhir--demikianlah firman Allah--bahwa Aku akan mencurahkan Roh-Ku ke atas semua manusia; maka anak-anakmu laki-laki dan perempuan akan bernubuat, dan teruna-terunamu akan mendapat penglihatan-penglihatan, dan orang-orangmu yang tua akan mendapat mimpi. <b>18</b> Juga ke atas hamba-hamba-Ku laki-laki dan perempuan akan Kucurahkan Roh-Ku pada hari-hari itu dan mereka akan bernubuat. <b>19</b> Dan Aku akan mengadakan mujizat-mujizat di atas, di langit dan tanda-tanda di bawah, di bumi: darah dan api dan gumpalan-gumpalan asap. <b>20</b> Matahari akan berubah menjadi gelap gulita dan bulan menjadi darah sebelum datangnya hari Tuhan, hari yang besar dan mulia itu. <b>21</b> Dan barangsiapa yang berseru kepada nama Tuhan akan diselamatkan."</p>
+        <p><strong>Kisah Para Rasul 2:36–42:</strong> <b>36</b> Jadi seluruh kaum Israel harus tahu dengan pasti, bahwa Allah telah membuat Yesus, yang kamu salibkan itu, menjadi Tuhan dan Kristus." <b>37</b> Ketika mereka mendengar hal itu hati mereka sangat terharu, lalu mereka bertanya kepada Petrus dan rasul-rasul yang lain: "Apakah yang harus kami perbuat, saudara-saudara?" <b>38</b> Jawab Petrus kepada mereka: "Bertobatlah dan hendaklah kamu masing-masing memberi dirimu dibaptis dalam nama Yesus Kristus untuk pengampunan dosamu, maka kamu akan menerima karunia Roh Kudus. <b>39</b> Sebab bagi kamulah janji itu dan bagi anak-anakmu dan bagi orang yang masih jauh, yaitu sebanyak yang akan dipanggil oleh Tuhan Allah kita." <b>40</b> Dan dengan banyak perkataan lain lagi ia memberi suatu kesaksian yang sungguh-sungguh dan ia mengecam dan menasihati mereka, katanya: "Berilah dirimu diselamatkan dari angkatan yang jahat ini." <b>41</b> Orang-orang yang menerima perkataannya itu memberi diri dibaptis dan pada hari itu jumlah mereka bertambah kira-kira tiga ribu jiwa. <b>42</b> Mereka bertekun dalam pengajaran rasul-rasul dan dalam persekutuan. Dan mereka selalu berkumpul untuk memecahkan roti dan berdoa.</p>
+        <p><strong>Efesus 4:11–14:</strong> <b>11</b> Dan Ialah yang memberikan baik rasul-rasul maupun nabi-nabi, baik pemberita-pemberita Injil maupun gembala-gembala dan pengajar-pengajar, <b>12</b> untuk memperlengkapi orang-orang kudus bagi pekerjaan pelayanan, bagi pembangunan tubuh Kristus, <b>13</b> sampai kita semua telah mencapai kesatuan iman dan pengetahuan yang benar tentang Anak Allah, kedewasaan penuh, dan tingkat pertumbuhan yang sesuai dengan kepenuhan Kristus, <b>14</b> sehingga kita bukan lagi anak-anak, yang diombang-ambingkan oleh rupa-rupa angin pengajaran, oleh permainan palsu manusia dalam kelicikan mereka yang menyesatkan,</p>
+      </div>
+
+      <h3>Ayat Uji Nabi dan Pendukung</h3>
+      <div class="tablewrap">
+        <table class="verses">
+          <thead><tr><th>Referensi</th><th>Teks Alkitab (TB)</th></tr></thead>
+          <tbody>
+            <tr><td>Yesaya 8:20</td><td>"Carilah pengajaran dan kesaksian!" Siapa yang tidak berbicara sesuai dengan perkataan itu, maka baginya tidak terbit fajar.</td></tr>
+            <tr><td>Yesaya 30:21</td><td>dan telingamu akan mendengar perkataan ini dari belakangmu: "Inilah jalan, berjalanlah mengikutinya," entah kamu menganan atau mengiri.</td></tr>
+            <tr><td>Matius 7:15–20</td><td><b>15</b> "Waspadalah terhadap nabi-nabi palsu yang datang kepadamu dengan menyamar seperti domba, tetapi sesungguhnya mereka adalah serigala yang buas. <b>16</b> Dari buahnyalah kamu akan mengenal mereka. Dapatkah orang memetik buah anggur dari semak duri atau buah ara dari rumput duri? <b>17</b> Demikianlah setiap pohon yang baik menghasilkan buah yang baik, sedang pohon yang tidak baik menghasilkan buah yang tidak baik. <b>18</b> Tidak mungkin pohon yang baik itu menghasilkan buah yang tidak baik, ataupun pohon yang tidak baik itu menghasilkan buah yang baik. <b>19</b> Dan setiap pohon yang tidak menghasilkan buah yang baik, pasti ditebang dan dibuang ke dalam api. <b>20</b> Jadi dari buahnyalah kamu akan mengenal mereka."</td></tr>
+            <tr><td>Matius 24:24, 29</td><td><b>24</b> Sebab Mesias-mesias palsu dan nabi-nabi palsu akan muncul dan mereka akan mengadakan tanda-tanda yang dahsyat dan mujizat-mujizat, sehingga sekiranya mungkin, mereka menyesatkan orang-orang pilihan juga. ... <b>29</b> "Segera sesudah siksaan pada masa itu, matahari akan menjadi gelap dan bulan tidak bercahaya dan bintang-bintang akan berjatuhan dari langit dan kuasa-kuasa langit akan goncang."</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="sec apx" id="apxb">
+      <h2><span class="num">B</span> Lampiran B: Sumber Ellen G. White &amp; Majalah Advent</h2>
+      <details class="fold">
+        <summary>Daftar Lengkap Sumber dan Tautan Bacaan Lanjutan</summary>
+        <ul>
+          <li><strong>Ellen G. White:</strong> <a href="https://m.egwwritings.org/en/book/132/toc" target="_blank" rel="noopener">The Great Controversy</a> (hlm. 611) · <a href="https://m.egwwritings.org/en/book/33/toc" target="_blank" rel="noopener">Gospel Workers</a> (hlm. 156–157) · <a href="https://whiteestate.org/absg/12" target="_blank" rel="noopener">White Estate ABSG Lesson 12</a>.</li>
+          <li><strong>Majalah Advent:</strong> Gerhard Pfandl, "The Testimony of Jesus" &amp; "God's Enduring Gift of Prophecy" (<em>Adventist Review</em>, 2018); kajian Hujan Awal &amp; Hujan Akhir (<em>Ministry Magazine</em>); peran <em>lesser light</em> &amp; misi (<em>Adventist World</em>).</li>
+          <li><strong>Beasiswa Advent:</strong> Ranko Stefanovic, "The 'Spirit of Prophecy' in the Revelation of John", dalam <em>The Gift of Prophecy in Scripture and History</em> (2015), hlm. 186–197, sebagaimana dirujuk Komentar Guru Resmi.</li>
+        </ul>
+      </details>
+      <p class="note">Untuk jejak verifikasi sumber secara lengkap, lihat berkas <code>teachers-guide.md</code>.</p>
+    </section>
+  </main>
+</div>
+
+<footer class="site-foot">
+  Teks Alkitab Terjemahan Baru · Lembaga Alkitab Indonesia (LAI). Panduan Guru Sekolah Sabat Triwulan IV 2026 Pelajaran 12.
+</footer>
+
+<div class="modal-backdrop" id="vmodal" role="dialog" aria-modal="true" aria-labelledby="vmodal-title">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="vmodal-title">Ayat Alkitab</h3>
+      <button type="button" class="modal-close" id="vmodal-close" aria-label="Tutup">&times;</button>
+    </div>
+    <div class="modal-body" id="vmodal-body"></div>
+  </div>
+</div>
+
+<script>window.__VERSES={"Why19:10":{"n":"10","t":"Maka tersungkurlah aku di depan kakinya untuk menyembah dia, tetapi ia berkata kepadaku: \"Janganlah berbuat demikian! Aku adalah hamba, sama dengan engkau dan saudara-saudaramu, yang memiliki kesaksian Yesus. Sembahlah Allah! Karena kesaksian Yesus adalah roh nubuat.\""},"Why12:17":{"n":"17","t":"Maka marahlah naga itu kepada perempuan itu, lalu pergi memerangi keturunannya yang lain, yang menuruti hukum-hukum Allah dan memiliki kesaksian Yesus."},"Mat24:24":{"n":"24","t":"Sebab Mesias-mesias palsu dan nabi-nabi palsu akan muncul dan mereka akan mengadakan tanda-tanda yang dahsyat dan mujizat-mujizat, sehingga sekiranya mungkin, mereka menyesatkan orang-orang pilihan juga."},"Mat24:29":{"n":"29","t":"\"Segera sesudah siksaan pada masa itu, matahari akan menjadi gelap dan bulan tidak bercahaya dan bintang-bintang akan berjatuhan dari langit dan kuasa-kuasa langit akan goncang."},"Yl2:28":{"n":"28","t":"\"Kemudian dari pada itu akan terjadi, bahwa Aku akan mencurahkan Roh-Ku ke atas semua manusia, maka anak-anakmu laki-laki dan perempuan akan bernubuat; orang-orangmu yang tua akan mendapat mimpi, teruna-terunamu akan mendapat penglihatan-penglihatan."},"Yl2:29":{"n":"29","t":"Juga ke atas hamba-hambamu laki-laki dan perempuan akan Kucurahkan Roh-Ku pada hari-hari itu."},"Yl2:30":{"n":"30","t":"Aku akan mengadakan mujizat-mujizat di langit dan di bumi: darah dan api dan gumpalan-gumpalan asap."},"Yl2:31":{"n":"31","t":"Matahari akan berubah menjadi gelap gulita dan bulan menjadi darah sebelum datangnya hari TUHAN yang hebat dan dahsyat itu."},"Yl2:32":{"n":"32","t":"Dan barangsiapa yang berseru kepada nama TUHAN akan diselamatkan, sebab di gunung Sion dan di Yerusalem akan ada keselamatan, seperti yang telah difirmankan TUHAN; dan setiap orang yang dipanggil TUHAN akan termasuk orang-orang yang terlepas.\""},"Yes30:21":{"n":"21","t":"dan telingamu akan mendengar perkataan ini dari belakangmu: \"Inilah jalan, berjalanlah mengikutinya,\" entah kamu menganan atau mengiri."},"Mat7:15":{"n":"15","t":"\"Waspadalah terhadap nabi-nabi palsu yang datang kepadamu dengan menyamar seperti domba, tetapi sesungguhnya mereka adalah serigala yang buas."},"Mat7:16":{"n":"16","t":"Dari buahnyalah kamu akan mengenal mereka. Dapatkah orang memetik buah anggur dari semak duri atau buah ara dari rumput duri?"},"Mat7:17":{"n":"17","t":"Demikianlah setiap pohon yang baik menghasilkan buah yang baik, sedang pohon yang tidak baik menghasilkan buah yang tidak baik."},"Mat7:18":{"n":"18","t":"Tidak mungkin pohon yang baik itu menghasilkan buah yang tidak baik, ataupun pohon yang tidak baik itu menghasilkan buah yang baik."},"Mat7:19":{"n":"19","t":"Dan setiap pohon yang tidak menghasilkan buah yang baik, pasti ditebang dan dibuang ke dalam api."},"Mat7:20":{"n":"20","t":"Jadi dari buahnyalah kamu akan mengenal mereka."},"Yes8:20":{"n":"20","t":"\"Carilah pengajaran dan kesaksian!\" Siapa yang tidak berbicara sesuai dengan perkataan itu, maka baginya tidak terbit fajar."},"Ef4:11":{"n":"11","t":"Dan Ialah yang memberikan baik rasul-rasul maupun nabi-nabi, baik pemberita-pemberita Injil maupun gembala-gembala dan pengajar-pengajar,"},"Ef4:12":{"n":"12","t":"untuk memperlengkapi orang-orang kudus bagi pekerjaan pelayanan, bagi pembangunan tubuh Kristus,"},"Ef4:13":{"n":"13","t":"sampai kita semua telah mencapai kesatuan iman dan pengetahuan yang benar tentang Anak Allah, kedewasaan penuh, dan tingkat pertumbuhan yang sesuai dengan kepenuhan Kristus,"},"Ef4:14":{"n":"14","t":"sehingga kita bukan lagi anak-anak, yang diombang-ambingkan oleh rupa-rupa angin pengajaran, oleh permainan palsu manusia dalam kelicikan mereka yang menyesatkan,"},"Kis2:1":{"n":"1","t":"Ketika tiba hari Pentakosta, semua orang percaya berkumpul di satu tempat."},"Kis2:2":{"n":"2","t":"Tiba-tiba turunlah dari langit suatu bunyi seperti tiupan angin keras yang memenuhi seluruh rumah, di mana mereka duduk;"},"Kis2:3":{"n":"3","t":"dan tampaklah kepada mereka lidah-lidah seperti nyala api yang bertebaran dan hinggap pada mereka masing-masing."},"Kis2:4":{"n":"4","t":"Maka penuhlah mereka dengan Roh Kudus, lalu mereka mulai berkata-kata dalam bahasa-bahasa lain, seperti yang diberikan oleh Roh itu kepada mereka untuk mengatakannya."},"Kis2:5":{"n":"5","t":"Waktu itu di Yerusalem diam orang-orang Yahudi yang saleh dari segala bangsa di bawah kolong langit."},"Kis2:6":{"n":"6","t":"Ketika turun bunyi itu, berkerumunlah orang banyak. Mereka bingung karena mereka masing-masing mendengar rasul-rasul itu berkata-kata dalam bahasa mereka sendiri."},"Kis2:7":{"n":"7","t":"Mereka semua tercengang-cengang dan heran, lalu berkata: \"Bukankah mereka semua yang berkata-kata itu orang Galilea?"},"Kis2:8":{"n":"8","t":"Bagaimana mungkin kita masing-masing mendengar mereka berkata-kata dalam bahasa kita sendiri, yaitu bahasa yang kita pakai di negeri asal kita:"},"Kis2:9":{"n":"9","t":"kita orang Partia, Media, Elam, penduduk Mesopotamia, Yudea dan Kapadokia, Pontus dan Asia,"},"Kis2:10":{"n":"10","t":"Frigia dan Pamfilia, Mesir dan daerah-daerah Libia yang berdekatan dengan Kirene, pendatang-pendatang dari Roma,"},"Kis2:11":{"n":"11","t":"baik orang Yahudi maupun penganut agama Yahudi, orang Kreta dan orang Arab, kita mendengar mereka berkata-kata dalam bahasa kita sendiri tentang perbuatan-perbuatan besar yang dilakukan Allah.\""},"Kis2:12":{"n":"12","t":"Mereka semuanya tercengang-cengang dan sangat termangu-mangu sambil berkata seorang kepada yang lain: \"Apakah artinya ini?\""},"Kis2:13":{"n":"13","t":"Tetapi orang lain menyindir: \"Mereka sedang mabuk oleh anggur manis.\""},"Kis2:14":{"n":"14","t":"Maka bangkitlah Petrus berdiri dengan kesebelas rasul itu, dan dengan suara nyaring ia berkata kepada mereka: \"Hai kamu orang Yahudi dan kamu semua yang tinggal di Yerusalem, ketahuilah dan camkanlah perkataanku ini."},"Kis2:15":{"n":"15","t":"Orang-orang ini tidak mabuk seperti yang kamu sangka, karena hari baru pukul sembilan,"},"Kis2:16":{"n":"16","t":"tetapi itulah yang difirmankan Allah dengan perantaraan nabi Yoel:"},"Kis2:17":{"n":"17","t":"Akan terjadi pada hari-hari terakhir--demikianlah firman Allah--bahwa Aku akan mencurahkan Roh-Ku ke atas semua manusia; maka anak-anakmu laki-laki dan perempuan akan bernubuat, dan teruna-terunamu akan mendapat penglihatan-penglihatan, dan orang-orangmu yang tua akan mendapat mimpi."},"Kis2:18":{"n":"18","t":"Juga ke atas hamba-hamba-Ku laki-laki dan perempuan akan Kucurahkan Roh-Ku pada hari-hari itu dan mereka akan bernubuat."},"Kis2:19":{"n":"19","t":"Dan Aku akan mengadakan mujizat-mujizat di atas, di langit dan tanda-tanda di bawah, di bumi: darah dan api dan gumpalan-gumpalan asap."},"Kis2:20":{"n":"20","t":"Matahari akan berubah menjadi gelap gulita dan bulan menjadi darah sebelum datangnya hari Tuhan, hari yang besar dan mulia itu."},"Kis2:21":{"n":"21","t":"Dan barangsiapa yang berseru kepada nama Tuhan akan diselamatkan."},"Kis2:36":{"n":"36","t":"Jadi seluruh kaum Israel harus tahu dengan pasti, bahwa Allah telah membuat Yesus, yang kamu salibkan itu, menjadi Tuhan dan Kristus.\""},"Kis2:37":{"n":"37","t":"Ketika mereka mendengar hal itu hati mereka sangat terharu, lalu mereka bertanya kepada Petrus dan rasul-rasul yang lain: \"Apakah yang harus kami perbuat, saudara-saudara?\""},"Kis2:38":{"n":"38","t":"Jawab Petrus kepada mereka: \"Bertobatlah dan hendaklah kamu masing-masing memberi dirimu dibaptis dalam nama Yesus Kristus untuk pengampunan dosamu, maka kamu akan menerima karunia Roh Kudus."},"Kis2:39":{"n":"39","t":"Sebab bagi kamulah janji itu dan bagi anak-anakmu dan bagi orang yang masih jauh, yaitu sebanyak yang akan dipanggil oleh Tuhan Allah kita.\""},"Kis2:40":{"n":"40","t":"Dan dengan banyak perkataan lain lagi ia memberi suatu kesaksian yang sungguh-sungguh dan ia mengecam dan menasihati mereka, katanya: \"Berilah dirimu diselamatkan dari angkatan yang jahat ini.\""},"Kis2:41":{"n":"41","t":"Orang-orang yang menerima perkataannya itu memberi diri dibaptis dan pada hari itu jumlah mereka bertambah kira-kira tiga ribu jiwa."},"Kis2:42":{"n":"42","t":"Mereka bertekun dalam pengajaran rasul-rasul dan dalam persekutuan. Dan mereka selalu berkumpul untuk memecahkan roti dan berdoa."},"Why22:8":{"n":"8","t":"Dan aku, Yohanes, akulah yang telah mendengar dan melihat semuanya itu. Dan setelah aku mendengar dan melihatnya, aku tersungkur di depan kaki malaikat, yang telah menunjukkan semuanya itu kepadaku, untuk menyembahnya."},"Why22:9":{"n":"9","t":"Tetapi ia berkata kepadaku: \"Jangan berbuat demikian! Aku adalah hamba, sama seperti engkau dan saudara-saudaramu, para nabi dan semua mereka yang menuruti segala perkataan kitab ini. Sembahlah Allah!\""}};</script>
+<script>
+(function(){
+  const root = document.documentElement;
+  const btnTheme = document.getElementById('btn-theme');
+  const btnMono = document.getElementById('btn-mono');
+  const btnLang = document.getElementById('btn-lang');
+
+  const savedTheme = localStorage.getItem('ss-theme');
+  if(savedTheme){ root.setAttribute('data-theme', savedTheme); }
+  const savedMono = localStorage.getItem('ss-mono');
+  if(savedMono === '1'){ root.setAttribute('data-mono', '1'); }
+  const savedLang = localStorage.getItem('ss-lang') || 'en';
+  root.setAttribute('data-lang', savedLang);
+
+  function syncButtons(){
+    btnTheme.textContent = root.getAttribute('data-theme') === 'dark' ? 'Mode Terang' : 'Mode Gelap';
+    btnMono.textContent = root.getAttribute('data-mono') === '1' ? 'Warna' : 'Mono';
+    const l = root.getAttribute('data-lang');
+    btnLang.textContent = l === 'en' ? 'Kutipan: EN' : l === 'id' ? 'Kutipan: ID' : 'Kutipan: EN+ID';
+  }
+  syncButtons();
+
+  btnTheme.addEventListener('click', ()=>{
+    const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    localStorage.setItem('ss-theme', next);
+    syncButtons();
+  });
+  btnMono.addEventListener('click', ()=>{
+    const next = root.getAttribute('data-mono') === '1' ? '0' : '1';
+    root.setAttribute('data-mono', next);
+    localStorage.setItem('ss-mono', next);
+    syncButtons();
+  });
+  btnLang.addEventListener('click', ()=>{
+    const cur = root.getAttribute('data-lang');
+    const next = cur === 'en' ? 'id' : cur === 'id' ? 'both' : 'en';
+    root.setAttribute('data-lang', next);
+    localStorage.setItem('ss-lang', next);
+    document.querySelectorAll('.bq').forEach(b=>b.removeAttribute('data-override'));
+    syncButtons();
+  });
+
+  document.querySelectorAll('.bq .tabs button').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const card = btn.closest('.bq');
+      const t = btn.getAttribute('data-t');
+      card.setAttribute('data-override', t);
+      card.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on', b===btn));
+    });
+  });
+
+  const modal = document.getElementById('vmodal');
+  const mTitle = document.getElementById('vmodal-title');
+  const mBody = document.getElementById('vmodal-body');
+  const mClose = document.getElementById('vmodal-close');
+  let lastFocus = null;
+
+  function openVerses(el){
+    lastFocus = el;
+    const keys = (el.getAttribute('data-v') || '').split(',').map(s=>s.trim()).filter(Boolean);
+    const ref = el.getAttribute('data-ref') || 'Ayat Alkitab';
+    mTitle.textContent = ref;
+    let html = '';
+    let missing = 0;
+    keys.forEach(k=>{
+      const v = window.__VERSES[k];
+      if(v){ html += '<p><b>'+v.n+'</b> '+v.t+'</p>'; }
+      else { missing++; }
+    });
+    if(!html){ html = '<p>Teks ayat belum tersedia di lampiran. Silakan buka Alkitab Anda.</p>'; }
+    else if(missing > 0){ html += '<p class="modal-note">Sebagian ayat dari rentang ini tidak tersimpan; silakan buka Alkitab Anda untuk ayat lengkapnya.</p>'; }
+    mBody.innerHTML = html;
+    modal.classList.add('open');
+    mClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    if(lastFocus){ lastFocus.focus(); }
+  }
+  document.querySelectorAll('a.v').forEach(a=>{
+    a.addEventListener('click', e=>{ e.preventDefault(); openVerses(a); });
+  });
+  mClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', e=>{ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', e=>{ if(e.key === 'Escape' && modal.classList.contains('open')) closeModal(); });
+
+  const tocLinks = document.querySelectorAll('nav.toc a');
+  const secs = Array.from(document.querySelectorAll('section.sec'));
+  const obs = new IntersectionObserver(entries=>{
+    entries.forEach(en=>{
+      if(en.isIntersecting){
+        tocLinks.forEach(a=>a.classList.toggle('active', a.getAttribute('href') === '#'+en.target.id));
+      }
+    });
+  }, {rootMargin:'-20% 0px -70% 0px'});
+  secs.forEach(s=>obs.observe(s));
+})();
+</script>
+</body>
+</html>
+
