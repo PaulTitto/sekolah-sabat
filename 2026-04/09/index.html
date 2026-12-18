@@ -65,6 +65,7 @@
     <nav class="ml-auto flex flex-wrap items-center justify-end gap-1.5 sm:gap-2 text-[13px] sm:text-sm max-w-full">
       <a href="#pelajaran" class="px-3 py-1.5 rounded-md hover:bg-gray-100">Pelajaran</a>
       <a href="#ringkasan" class="px-3 py-1.5 rounded-md hover:bg-gray-100">Ringkasan</a>
+      <a href="#tanya" class="px-3 py-1.5 rounded-md hover:bg-gray-100">Tanya</a>
       <a href="#bagikan" class="px-3 py-1.5 rounded-md hover:bg-gray-100">Bagikan</a>
       <a href="#catatan" class="px-3 py-1.5 rounded-md hover:bg-gray-100">Catatan</a>
       <a href="#bacaan" class="px-3 py-1.5 rounded-md hover:bg-gray-100">Bacaan</a>
@@ -127,6 +128,13 @@
       <p class="text-xs font-semibold tracking-widest text-gray-400 uppercase mb-2">Pokok Utama</p>
       <p class="serif text-lg leading-relaxed">Tidak ada satu ujian tunggal bagi kenabian: supranatural, harmoni dengan Alkitab, berpusat pada Yesus, buah kehidupan, dan nubuat yang tergenapi — semuanya harus lulus bersama, sebagaimana berlian lulus beberapa pengujian. Dan di atas semuanya: “Kecaplah dan lihatlah” — bukti terkuat selalu pengalaman pribadi yang penuh doa dengan tulisan itu sendiri.</p>
     </div>
+  </section>
+
+  <!-- PERTANYAAN KRITIS -->
+  <section id="tanya" class="no-print mt-14">
+    <h2 class="text-2xl font-bold mb-2">Pertanyaan Kritis</h2>
+    <p class="text-sm text-gray-600 mb-5 max-w-2xl">Pertanyaan pembedah untuk tiap pelajaran harian — untuk diskusi kelas atau pembelajaran pribadi. Bukan pertanyaan hafalan: setiap pertanyaan dirancang untuk menguji asumsi, bukan mengingat jawaban.</p>
+    <div class="grid md:grid-cols-2 gap-4" id="tanya-grid"></div>
   </section>
 
   <!-- BAGIKAN / KARTU INSTAGRAM -->
@@ -348,6 +356,55 @@ document.getElementById('share-grid').innerHTML = SHARE.map(c=>`
     </div>
   </a>`).join('');
 
+// Pertanyaan kritis per pelajaran harian
+const CRIT = [
+  {num:"01", day:"Sabat", title:"Menguji Para Nabi", qs:[
+    "Kalau “sebagian besar pengujian tidak konklusif dengan sendirinya”, berapa banyak ujian yang cukup sebelum kita yakin — dan siapa yang menentukan ambang itu?",
+    "Mengapa kita lebih cepat menguji klaim nabi orang lain daripada klaim yang kita terima sendiri dari tradisi kita?",
+    "Apa bedanya “menguji nabi” dengan “mencari alasan untuk mempertahankan nabi yang sudah kita sukai”?"
+  ]},
+  {num:"02", day:"Minggu", title:"Peran Supranatural", qs:[
+    "Jika Iblis pun bisa menunjukkan hal supranatural (Ul. 13:1–5), mengapa pengalaman/penglihatan masih sering dipakai sebagai bukti utama keaslian?",
+    "Fenomena fisik yang dialami Daniel meyakinkan para saksi — di titik mana fenomena berhenti menjadi bukti dan mulai menjadi pengalaman pribadi yang tak bisa diverifikasi?",
+    "“Semua ujian harus ada” — ujian mana yang paling sering dilewati orang ketika hasil ujian lain terlihat mengesankan, dan mengapa?"
+  ]},
+  {num:"03", day:"Senin", title:"Harmoni dengan Alkitab", qs:[
+    "Siapa yang memegang standar: kalau penafsiran Alkitab pun berbeda-beda, “selaras dengan Alkitab” versi siapa yang dipakai untuk menguji nabi?",
+    "Wahyu bersifat progresif — di mana batas antara “pemahaman yang lebih dalam” dengan “penyimpangan” yang tampak sebagai pendalaman?",
+    "Seandainya nabi benar tidak pernah mengalihkan dari kebenaran alkitabiah, bagaimana kita menyikapi bagian tulisan seorang nabi yang tampak “meminimalkan” satu teks?"
+  ]},
+  {num:"04", day:"Selasa", title:"Inkarnasi Kristus", qs:[
+    "Ujian ini melampaui persetujuan intelektual — apa bukti konkret bahwa seorang guru benar-benar “memusatkan” Yesus, bukan sekadar menyebut-Nya?",
+    "Banyak tokoh agama mengaku percaya Yesus manusia-Allah, namun ajarannya menyimpang. Apa yang hilang dari ujian ini sehingga masih bisa lolos?",
+    "Jika nabi yang benar “tidak menciptakan pengikut sendiri”, bagaimana menguji gerakan yang pertumbuhannya justru bergantung pada figur utamanya?"
+  ]},
+  {num:"05", day:"Rabu", title:"Buah-Buah Positif", qs:[
+    "Yunus, Paulus, dan Petrus pernah salah — jadi kesalahan macam apa yang membatalkan pelayanan, dan kesalahan macam apa yang tidak?",
+    "“Buah dinilai sepanjang waktu”: berapa lama kita harus menunggu, dan apakah keberhasilan gerakan (pertumbuhan, kesatuan) bisa menyesatkan sebagai “buah”?",
+    "Gaya hidup yang bertentangan dengan pekabaran — di mana garis antara kelemahan yang diakui dengan kontradiksi yang meniadakan pelayanan?"
+  ]},
+  {num:"06", day:"Kamis", title:"Nubuat yang Tergenapi", qs:[
+    "Nubuat bersyarat (Niniwe) membuat “prediksi gagal” tidak selalu membuktikan nabi palsu — lalu ujian ini masih bisa dipakai bagaimana secara adil?",
+    "Siapa yang mencatat dan mengecek prediksi yang belum jatuh temponya — dan apa risikonya kalau pengecekannya dilakukan oleh pengikut nabi itu sendiri?",
+    "“Pilihan kita menentukan realitas masa depan”: apakah cara ini bisa dipakai untuk membenarkan nubuat yang ternyata tidak tergenapi?"
+  ]},
+  {num:"07", day:"Jumat", title:"“Kecaplah dan Lihatlah”", qs:[
+    "Tiga argumen pembelaan (kelanggengan karunia, buah baik, unsur supranatural) adalah ujian yang sama dengan hari Minggu–Kamis — argumen mana yang paling kuat, dan mana yang paling gampang dipalsukan?",
+    "“Pengalaman pribadi” sebagai bukti terkuat: apakah pengalaman yang tidak terjadi pada orang lain bisa dijadikan dasar keyakinan komunal?",
+    "Membaca Steps to Christ dulu sebagai tes — apa untungnya memulai dari tulisan yang paling Kristus-sentris sebelum menilai klaim kenabian seseorang?"
+  ]},
+];
+document.getElementById('tanya-grid').innerHTML = CRIT.map(c=>`
+  <div class="bg-white rounded-2xl border border-black/5 p-5 shadow-sm">
+    <div class="flex items-center gap-2 mb-3">
+      <span class="chip text-white shrink-0" style="background:var(--c-primary)">${c.num}</span>
+      <span class="text-xs text-gray-500 leading-snug">${c.day} · ${c.title}</span>
+    </div>
+    <ul class="space-y-2.5 text-sm text-gray-700 leading-relaxed" style="list-style:none;margin:0;padding:0">
+      ${c.qs.map(q=>`<li class="flex gap-2"><span class="shrink-0 font-bold" style="color:var(--c-primary)">?</span><span>${q}</span></li>`).join('')}
+    </ul>
+  </div>`).join('');
+
 // Build print view
 document.getElementById('print-area').innerHTML = `
   <h1 style="font-size:26px;margin:0 0 4px">Menguji Para Nabi</h1>
@@ -361,6 +418,12 @@ document.getElementById('print-area').innerHTML = `
     </div>`).join('')}
   <h2 style="font-size:19px;margin:24px 0 8px">Catatan Impromptu Bible Study — Menguji Para Nabi</h2>
   ${NOTE.content}
+  <h2 style="font-size:19px;margin:24px 0 8px">Pertanyaan Kritis — per pelajaran harian</h2>
+  ${CRIT.map(c=>`
+    <div style="margin-bottom:12px">
+      <b>${c.num} · ${c.day} — ${c.title}</b>
+      <ul style="margin:4px 0 0 18px;padding:0">${c.qs.map(q=>`<li style="margin-bottom:4px">${q}</li>`).join('')}</ul>
+    </div>`).join('')}
   <h2 style="font-size:19px;margin:24px 0 8px">Saran Poin Diskusi bagi Guru SS</h2>
   <ol style="margin:0 0 12px 20px">${NOTE.discussion.map(d=>`<li style="margin-bottom:6px">${d}</li>`).join('')}</ol>
   <p style="font-size:12px;color:#666;border-top:1px solid #ddd;padding-top:10px">Sumber pelajaran: Adventech/sabbath-school-lessons — src/in/2026-04/09. Catatan: dokumen Google Docs “Impromptu Bible Study — Menguji Para Nabi”. Ringkasan disusun untuk memudahkan membaca; teks pelajaran harian mengikuti sumber.</p>`;
